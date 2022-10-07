@@ -5,8 +5,30 @@
 ## Procédures
 
 ### Mise en place de ESXi
-Pour commencer, il faut se rendre sur le site web de vmware pour télécharger l'iso d'installation de VMware ESXi:  
+- Pour commencer, il faut se rendre sur le site web de VMWare pour télécharger l'iso d'installation de VMware ESXi:  
 https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7  
+- Ensuite, lancer VMWare  
+- Sélectionnez "Create a New Virtual Machine"  
+- Sélectionnez l'image iso que vous venez de télécharger   
+- Nommer votre machine virtuel   
+- Choisissez une taille adéquate pour ESXi (recommandé 142GB)  
+![image](https://user-images.githubusercontent.com/71312500/194524591-69dc8635-42d3-495e-b8f3-e8f41afb15cc.png)
+- Cliquez sur "Finish"  
+- La machine virtuel se lancer et charge l'installateur de ESXi   
+- Lorsque c'est terminé , ESXi va démarrer tous les services nécessaires à son exécution  
+![image](https://user-images.githubusercontent.com/71312500/194524701-26129a57-639d-4615-92d6-94ac458eea5b.png)
+- Il va vous demander de choisir un disque disponible pour l'installation et vous pouvez sélectionner le disque de 142GB que vous avez précédemment configurer  
+![image](https://user-images.githubusercontent.com/71312500/194524722-c6c62ca9-5ce6-4564-8c1f-5e339d221c73.png)
+- Vous pouvez alors sélectionner la disposition du clavier  
+![image](https://user-images.githubusercontent.com/71312500/194524757-266b88f8-8b38-4c87-94a9-a15509be7139.png)
+- Choisissez ensuite un mot de passe pour le root (! faire attention à la disposition clavier )  
+![image](https://user-images.githubusercontent.com/71312500/194524792-24b47f29-76f1-4cfa-a71a-46a2aed01481.png)
+- Confirmez l'installation   
+![image](https://user-images.githubusercontent.com/71312500/194524827-123438b5-1154-468f-80b1-8f5fb158c5bf.png)  
+![image](https://user-images.githubusercontent.com/71312500/194524857-ef311bba-1728-4dbf-9daa-3d81a9713d80.png)
+- Redémarrez la VM  
+- Lorsque celle-ci aura redémarré, cette page devrait s'afficher correctement. 
+![image](https://user-images.githubusercontent.com/71312500/194524889-804bd7c6-231f-4688-84cd-e8e5732dbf0b.png)
 
 ### Mise en place des VMs
 
