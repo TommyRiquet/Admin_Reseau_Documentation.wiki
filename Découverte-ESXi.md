@@ -41,6 +41,7 @@ https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7
 - Aller dans l'onglet "Machines virtuelles" et sélectionner "Créer/Enregistrer une machine virtuelle" 
 - Ajoutez lui un nom ,un OS et un disque de stockage
 - Personnalisez le matériel virtuel de la machine en fonction de vos capacités  
+- Ajouter l'image iso de l'OS dans le lecteur de CD/DVD  
 - Faites de même pour la seconde machine virtuelle 
 ![image](https://user-images.githubusercontent.com/71312500/194527908-a140b6c4-7b43-4116-be7a-3759c5e763e9.png)
 
