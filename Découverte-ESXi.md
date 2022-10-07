@@ -1,12 +1,15 @@
 # Documentation "Découverte ESXi"
+### Qu'est-ce que ESXi?
+ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement sur un serveur physique et travaille indépendamment du système d'exploitation. Un hyperviseur est une couche intermédiaire entre le hardware, couche physique, et une machine virtuelle. Le logiciel du superviseur gère à la fois les composants physiques et virtuels et permet à différentes machines de travailler sur le même système sans interférences entre elles.
 
 ## Infrastructure 
 
 ## Procédures
 
+
 ### Mise en place de ESXi
-- Pour commencer, il faut se rendre sur le site web de VMWare pour télécharger l'iso d'installation de VMware ESXi:  
-https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7  
+- Pour commencer, il faut se rendre sur le site web de VMWare pour télécharger l'[iso d'installation de VMware ESXi](https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7):  
+  
 - Ensuite, lancer VMWare  
 - Sélectionnez "Create a New Virtual Machine"  
 - Sélectionnez l'image iso que vous venez de télécharger   
@@ -14,7 +17,7 @@ https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7
 - Choisissez une taille adéquate pour ESXi (recommandé 142GB)  
 ![image](https://user-images.githubusercontent.com/71312500/194524591-69dc8635-42d3-495e-b8f3-e8f41afb15cc.png)
 - Cliquez sur "Finish"  
-- La machine virtuel se lancer et charge l'installateur de ESXi   
+- La machine virtuel se lance et charge l'installateur de ESXi   
 - Lorsque c'est terminé , ESXi va démarrer tous les services nécessaires à son exécution  
 ![image](https://user-images.githubusercontent.com/71312500/194524701-26129a57-639d-4615-92d6-94ac458eea5b.png)
 - Il va vous demander de choisir un disque disponible pour l'installation et vous pouvez sélectionner le disque de 142GB que vous avez précédemment configurer  
@@ -32,7 +35,7 @@ https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7
 
 ### Mise en place des VMs
 
-- Rendez-vous sur à l'adresse donnée par ESXi au point précédent  
+- Rendez-vous à l'adresse IP donnée par ESXi au point précédent  
 ![image](https://user-images.githubusercontent.com/71312500/194525304-419f47f2-1de1-41a4-af8e-c3882ec92056.png)
 
 - Connectez vous  
@@ -58,3 +61,7 @@ https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7
 ## Ressources  
 - fichier ISO d’installation de vmware ESXi 
 - fichier ISO d’installation de centos 7
+
+## Sources
+- https://en.wikipedia.org/wiki/VMware_ESXi
+- https://www.ionos.fr/digitalguide/serveur/know-how/esxi/
