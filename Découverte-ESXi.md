@@ -5,6 +5,8 @@
 ## Procédures
 
 ### Mise en place de ESXi
+Pour commencer, il faut se rendre sur le site web de vmware pour télécharger l'iso d'installation de VMware ESXi:  
+https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7  
 
 ### Mise en place des VMs
 
