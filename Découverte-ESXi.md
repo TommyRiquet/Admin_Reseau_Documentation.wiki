@@ -32,6 +32,22 @@ https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7
 
 ### Mise en place des VMs
 
+- Rendez-vous sur à l'adresse donnée par ESXi au point précédent  
+![image](https://user-images.githubusercontent.com/71312500/194525304-419f47f2-1de1-41a4-af8e-c3882ec92056.png)
+
+- Connectez vous  
+![image](https://user-images.githubusercontent.com/71312500/194525676-ca4738f1-69ae-4bc4-b88b-e18874906d0f.png)
+
+- Aller dans l'onglet "Machines virtuelles" et sélectionner "Créer/Enregistrer une machine virtuelle" 
+- Ajoutez lui un nom ,un OS et un disque de stockage
+- Personnalisez le matériel virtuel de la machine en fonction de vos capacités  
+- Faites de même pour la seconde machine virtuelle 
+![image](https://user-images.githubusercontent.com/71312500/194527908-a140b6c4-7b43-4116-be7a-3759c5e763e9.png)
+
+
+
+
+
 ### Configuration du vswitch 
 
 ### Création d'une troisième VM 
