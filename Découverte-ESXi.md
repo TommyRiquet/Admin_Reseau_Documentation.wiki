@@ -43,14 +43,20 @@ ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement su
 
 - Aller dans l'onglet "Machines virtuelles" et sélectionner "Créer/Enregistrer une machine virtuelle" 
 - Ajoutez lui un nom ,un OS et un disque de stockage
-- Personnalisez le matériel virtuel de la machine en fonction de vos capacités  
-- Ajouter l'image iso de l'OS dans le lecteur de CD/DVD  
+![image](https://user-images.githubusercontent.com/74317937/194635824-5b952a76-348a-4f77-88d3-5dcf9a12092a.png)
+
+![image](https://user-images.githubusercontent.com/74317937/194636282-c9fbb840-d1a0-4df1-97f9-51d3fae2087c.png) 
+- Si ce problème-là apparaît, il faut éteindre l'hyperviseur. Quand on le rallume, il faut accéder aux boot options en pressant shift+o dans les 5 secondes. 
+- Il faut alors éditer la ligne de commande :  
+```
+>systemMediaSize=min
+```
+En effet, ESXi alloue par défaut 138GB à une partition nommée VMFS-L, la commande ci-dessus forcera la taille au min=32GB.
+
+---------
+ 
 - Faites de même pour la seconde machine virtuelle 
 ![image](https://user-images.githubusercontent.com/71312500/194527908-a140b6c4-7b43-4116-be7a-3759c5e763e9.png)
-
-
-
-
 
 ### Configuration du vswitch 
 
@@ -65,3 +71,6 @@ ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement su
 ## Sources
 - https://en.wikipedia.org/wiki/VMware_ESXi
 - https://www.ionos.fr/digitalguide/serveur/know-how/esxi/
+- https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html
+- https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers
+- https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/
