@@ -46,24 +46,22 @@ ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement su
 ![image](https://user-images.githubusercontent.com/74317937/194635824-5b952a76-348a-4f77-88d3-5dcf9a12092a.png)
 
 ![image](https://user-images.githubusercontent.com/74317937/194636282-c9fbb840-d1a0-4df1-97f9-51d3fae2087c.png) 
-- Si ce problème-là apparaît, il faut éteindre l'hyperviseur. Quand on le rallume, il faut accéder aux boot options en pressant shift+o dans les 5 secondes. 
-![image](https://user-images.githubusercontent.com/74317937/194709122-ab70efb7-5ec2-4794-a196-2d7ac1fdb8a7.png)
-![image](https://user-images.githubusercontent.com/74317937/194709212-6998035e-c983-4e5c-8e38-35ef89301348.png)
-![image](https://user-images.githubusercontent.com/74317937/194709505-42c9757c-71b7-49ac-bafa-291588e04286.png)
-![image](https://user-images.githubusercontent.com/74317937/194711119-9671b613-bb33-4806-9aea-fc82d3db9e5f.png)
-
-
+- Si ce problème-là apparaît, il faut réinstaller l'hyperviseur. Au démarrage, il faut accéder aux boot options en pressant shift+o dans les 5 secondes. 
 
 - Il faut alors éditer la ligne de commande :  
 ```
 >systemMediaSize=min
 ```
 En effet, ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-dessus forcera la taille au min=32GB.
+* Sans systemMediaSize
+![image](https://user-images.githubusercontent.com/74317937/194709212-6998035e-c983-4e5c-8e38-35ef89301348.png)
+* Avec systemMediaSizeSans 
+![image](https://user-images.githubusercontent.com/74317937/194711119-9671b613-bb33-4806-9aea-fc82d3db9e5f.png)
 
----------
- 
-- Faites de même pour la seconde machine virtuelle 
+Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle 
 ![image](https://user-images.githubusercontent.com/71312500/194527908-a140b6c4-7b43-4116-be7a-3759c5e763e9.png)
+![image](https://user-images.githubusercontent.com/74317937/194711761-b034d6a8-a432-46bf-a8e5-f8e95e5ad7ed.png)
+
 
 ### Configuration du vswitch 
 
