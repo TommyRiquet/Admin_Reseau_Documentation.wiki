@@ -45,12 +45,12 @@ ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement su
 - Ajoutez lui un nom ,un OS et un disque de stockage
 ![image](https://user-images.githubusercontent.com/74317937/194635824-5b952a76-348a-4f77-88d3-5dcf9a12092a.png)
 
-- Problème possible
+- Problème possible (et même plus que possible ❗ )
 ![image](https://user-images.githubusercontent.com/74317937/194636282-c9fbb840-d1a0-4df1-97f9-51d3fae2087c.png) 
 - Si ce problème-là apparaît, il faut réinstaller l'hyperviseur.  
 Au démarrage, il faut accéder aux boot options en pressant shift+o dans les 5 secondes. 
 
-- Il faut alors éditer la ligne de commande :  
+- Il faut alors éditer la ligne de commande suivante :  
 ```
 >systemMediaSize=min
 ```
@@ -64,8 +64,10 @@ ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-d
 Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle 
 ![image](https://user-images.githubusercontent.com/74317937/194711900-7c1bfa7e-1c67-4561-95f9-58583931a9e4.png)
 
-
 ### Configuration du vswitch 
+
+![image](https://user-images.githubusercontent.com/74317937/194712725-504bd759-456c-4d53-a664-6d4db65b0ff9.png)
+
 
 ### Création d'une troisième VM 
 
