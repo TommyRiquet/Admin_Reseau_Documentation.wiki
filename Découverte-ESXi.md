@@ -47,11 +47,18 @@ ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement su
 
 ![image](https://user-images.githubusercontent.com/74317937/194636282-c9fbb840-d1a0-4df1-97f9-51d3fae2087c.png) 
 - Si ce problème-là apparaît, il faut éteindre l'hyperviseur. Quand on le rallume, il faut accéder aux boot options en pressant shift+o dans les 5 secondes. 
+![image](https://user-images.githubusercontent.com/74317937/194709122-ab70efb7-5ec2-4794-a196-2d7ac1fdb8a7.png)
+![image](https://user-images.githubusercontent.com/74317937/194709212-6998035e-c983-4e5c-8e38-35ef89301348.png)
+![image](https://user-images.githubusercontent.com/74317937/194709505-42c9757c-71b7-49ac-bafa-291588e04286.png)
+![image](https://user-images.githubusercontent.com/74317937/194711119-9671b613-bb33-4806-9aea-fc82d3db9e5f.png)
+
+
+
 - Il faut alors éditer la ligne de commande :  
 ```
 >systemMediaSize=min
 ```
-En effet, ESXi alloue par défaut 138GB à une partition nommée VMFS-L, la commande ci-dessus forcera la taille au min=32GB.
+En effet, ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-dessus forcera la taille au min=32GB.
 
 ---------
  
@@ -74,3 +81,4 @@ En effet, ESXi alloue par défaut 138GB à une partition nommée VMFS-L, la comm
 - https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html
 - https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers
 - https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/
+- https://www.youtube.com/watch?v=qUgOwMheJcE
