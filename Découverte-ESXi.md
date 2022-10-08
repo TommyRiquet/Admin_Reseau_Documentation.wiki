@@ -38,29 +38,31 @@ ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement su
 - Rendez-vous à l'adresse IP donnée par ESXi au point précédent  
 ![image](https://user-images.githubusercontent.com/71312500/194525304-419f47f2-1de1-41a4-af8e-c3882ec92056.png)
 
-- Connectez vous  
+- Connectez-vous  
 ![image](https://user-images.githubusercontent.com/71312500/194525676-ca4738f1-69ae-4bc4-b88b-e18874906d0f.png)
 
 - Aller dans l'onglet "Machines virtuelles" et sélectionner "Créer/Enregistrer une machine virtuelle" 
 - Ajoutez lui un nom ,un OS et un disque de stockage
 ![image](https://user-images.githubusercontent.com/74317937/194635824-5b952a76-348a-4f77-88d3-5dcf9a12092a.png)
 
+- Problème possible
 ![image](https://user-images.githubusercontent.com/74317937/194636282-c9fbb840-d1a0-4df1-97f9-51d3fae2087c.png) 
-- Si ce problème-là apparaît, il faut réinstaller l'hyperviseur. Au démarrage, il faut accéder aux boot options en pressant shift+o dans les 5 secondes. 
+- Si ce problème-là apparaît, il faut réinstaller l'hyperviseur.  
+Au démarrage, il faut accéder aux boot options en pressant shift+o dans les 5 secondes. 
 
 - Il faut alors éditer la ligne de commande :  
 ```
 >systemMediaSize=min
 ```
-En effet, ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-dessus forcera la taille au min=32GB.
+#### **Explication**
+ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-dessus forcera la taille au min=32GB.
 * Sans systemMediaSize
 ![image](https://user-images.githubusercontent.com/74317937/194709212-6998035e-c983-4e5c-8e38-35ef89301348.png)
-* Avec systemMediaSizeSans 
+* Avec systemMediaSize 
 ![image](https://user-images.githubusercontent.com/74317937/194711119-9671b613-bb33-4806-9aea-fc82d3db9e5f.png)
 
 Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle 
-![image](https://user-images.githubusercontent.com/71312500/194527908-a140b6c4-7b43-4116-be7a-3759c5e763e9.png)
-![image](https://user-images.githubusercontent.com/74317937/194711761-b034d6a8-a432-46bf-a8e5-f8e95e5ad7ed.png)
+![image](https://user-images.githubusercontent.com/74317937/194711900-7c1bfa7e-1c67-4561-95f9-58583931a9e4.png)
 
 
 ### Configuration du vswitch 
