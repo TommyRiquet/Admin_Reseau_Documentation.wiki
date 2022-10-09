@@ -68,6 +68,11 @@ Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle
 
 ![image](https://user-images.githubusercontent.com/74317937/194712725-504bd759-456c-4d53-a664-6d4db65b0ff9.png)
 
+###Switch
+![image](https://user-images.githubusercontent.com/74317937/194776273-71bab60e-aae7-4c42-b5b1-22c7c5dd038c.png)
+![image](https://user-images.githubusercontent.com/74317937/194776288-0f857a84-4766-4a83-ae71-0f14eae6a44f.png)
+![image](https://user-images.githubusercontent.com/74317937/194776361-4facbc60-0853-4d76-a801-ff0adca25b90.png)
+![image](https://user-images.githubusercontent.com/74317937/194776402-520ec4b4-5731-40f8-823d-eff0e148a245.png)
 
 ### Création d'une troisième VM 
 
