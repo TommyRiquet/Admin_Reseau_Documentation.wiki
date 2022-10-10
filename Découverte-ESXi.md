@@ -65,7 +65,8 @@ Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle
 
 ### Installation des VM
 
-Lancez la machine choisie et procédez à l'installation de centos 7.
+Lancez la machine choisie et procédez à l'installation de centos 7
+
 ##Quentin
 
 N'oubliez pas d'établir la connexion dans la partie "réseau et nom d'hôte"
