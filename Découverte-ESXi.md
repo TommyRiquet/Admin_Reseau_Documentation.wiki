@@ -50,9 +50,9 @@ ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement su
 - Si ce problème-là apparaît, il faut réinstaller l'hyperviseur.  
 Au démarrage, il faut accéder aux boot options en pressant shift+o dans les 5 secondes. 
 
-- Il faut alors éditer la ligne de commande suivante :  
+- Il faut alors éditer la ligne de commande :  
 ```
->systemMediaSize=min
+>runweasel cdromboot systemMediaSize=min
 ```
 #### **Explication**
 ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-dessus forcera la taille au min=32GB.
