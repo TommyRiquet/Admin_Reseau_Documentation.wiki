@@ -64,7 +64,11 @@ ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-d
 Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle 
 ![image](https://user-images.githubusercontent.com/74317937/194711900-7c1bfa7e-1c67-4561-95f9-58583931a9e4.png)
 
-Une fois les VM créées, il faut procéder à l'installation. 
+Installation des VM
+
+Lancez la machine choisie et procédez à l'installation de centos 7.
+
+ 
 ![image](https://user-images.githubusercontent.com/74317937/194844609-3ef3c9c6-8658-4676-8609-21ccb7f86567.png)
 
 
