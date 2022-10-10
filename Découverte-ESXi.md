@@ -64,6 +64,10 @@ ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-d
 Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle 
 ![image](https://user-images.githubusercontent.com/74317937/194711900-7c1bfa7e-1c67-4561-95f9-58583931a9e4.png)
 
+Une fois les VM créées, il faut procéder à l'installation. 
+![image](https://user-images.githubusercontent.com/74317937/194844609-3ef3c9c6-8658-4676-8609-21ccb7f86567.png)
+
+
 ### Configuration du vswitch 
 
 ![image](https://user-images.githubusercontent.com/74317937/194712725-504bd759-456c-4d53-a664-6d4db65b0ff9.png)
@@ -75,8 +79,7 @@ Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle
 ![image](https://user-images.githubusercontent.com/74317937/194776402-520ec4b4-5731-40f8-823d-eff0e148a245.png)
 
 ### Création d'une troisième VM 
-
-### Testing 
+On procède comme pour les VM précédentes 
 
 ## Ressources  
 - fichier ISO d’installation de vmware ESXi 
