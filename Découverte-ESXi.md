@@ -1,5 +1,5 @@
 # Documentation "Découverte ESXi"
-### Qu'est-ce que ESXi?[^1][^2]
+### Qu'est-ce que ESXi?
 ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement sur un serveur physique et travaille indépendamment du système d'exploitation. Un hyperviseur est une couche intermédiaire entre le hardware, couche physique, et une machine virtuelle. Le logiciel du superviseur gère à la fois les composants physiques et virtuels et permet à différentes machines de travailler sur le même système sans interférences entre elles.
 
 ## Infrastructure 
@@ -53,7 +53,7 @@ Au démarrage, il faut accéder aux boot options en pressant shift+o dans les 5 
 ```
 >runweasel cdromboot systemMediaSize=min
 ```
-#### **Explication**[^3][^4][^5][^6]
+#### **Explication**
 ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-dessus forcera la taille au min=32GB.
 * Sans systemMediaSize
 ![image](https://user-images.githubusercontent.com/74317937/194709212-6998035e-c983-4e5c-8e38-35ef89301348.png)
@@ -94,9 +94,9 @@ On procède comme pour les VM précédentes pour créer et installer la troisiè
 - fichier ISO d’installation de centos 7
 
 ## Sources
-[^1]: dsfdfssdfq https://en.wikipedia.org/wiki/VMware_ESXi
-[^2]: https://www.ionos.fr/digitalguide/serveur/know-how/esxi/
-[^3]: https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html
-[^4]: https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers
-[^5]: https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/
-[^6]: https://www.youtube.com/watch?v=qUgOwMheJcE
+[^1]: https://en.wikipedia.org/wiki/VMware_ESXi  
+[^2]: https://www.ionos.fr/digitalguide/serveur/know-how/esxi/  
+[^3]: https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html  
+[^4]: https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers  
+[^5]: https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/  
+[^6]: https://www.youtube.com/watch?v=qUgOwMheJcE  
