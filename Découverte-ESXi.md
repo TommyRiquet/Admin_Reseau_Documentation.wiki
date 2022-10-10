@@ -1,5 +1,5 @@
 # Documentation "Découverte ESXi"
-### Qu'est-ce que ESXi? [^1][^2]
+### Qu'est-ce que ESXi?[^1][^2]
 ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement sur un serveur physique et travaille indépendamment du système d'exploitation. Un hyperviseur est une couche intermédiaire entre le hardware, couche physique, et une machine virtuelle. Le logiciel du superviseur gère à la fois les composants physiques et virtuels et permet à différentes machines de travailler sur le même système sans interférences entre elles.
 
 ## Infrastructure 
@@ -53,7 +53,7 @@ Au démarrage, il faut accéder aux boot options en pressant shift+o dans les 5 
 ```
 >runweasel cdromboot systemMediaSize=min
 ```
-#### **Explication** [^3][^4][^5][^6]
+#### **Explication**[^3][^4][^5][^6]
 ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-dessus forcera la taille au min=32GB.
 * Sans systemMediaSize
 ![image](https://user-images.githubusercontent.com/74317937/194709212-6998035e-c983-4e5c-8e38-35ef89301348.png)
