@@ -67,7 +67,10 @@ Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle
 
 Lancez la machine choisie et procédez à l'installation de centos 7
 
-##Quentin
+Assurez-vous de bien indiqué un mot de passe pour l'administrateur ainsi que de créer un utilisateur 
+![Capture d’écran 2022-10-10 123412](https://user-images.githubusercontent.com/71373028/194940021-c88ecbb5-6647-461a-b584-93b7f0e03da1.jpg)
+![Capture d’écran 2022-10-10 123501](https://user-images.githubusercontent.com/71373028/194940101-d33e42fe-8709-4c52-b19f-5ae5356b6010.jpg)
+![Capture d’écran 2022-10-10 123759](https://user-images.githubusercontent.com/71373028/194940114-cbcdf8b9-a467-452f-8f3e-c299ba1dbb86.jpg)
 
 N'oubliez pas d'établir la connexion dans la partie "réseau et nom d'hôte"
 ![image](https://user-images.githubusercontent.com/74317937/194844609-3ef3c9c6-8658-4676-8609-21ccb7f86567.png)
