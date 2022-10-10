@@ -1,11 +1,10 @@
 # Documentation "Découverte ESXi"
-### Qu'est-ce que ESXi?
+### Qu'est-ce que ESXi? [^1][^2]
 ESXi est un hyperviseur de type 1 ou bare metal. Il est installé directement sur un serveur physique et travaille indépendamment du système d'exploitation. Un hyperviseur est une couche intermédiaire entre le hardware, couche physique, et une machine virtuelle. Le logiciel du superviseur gère à la fois les composants physiques et virtuels et permet à différentes machines de travailler sur le même système sans interférences entre elles.
 
 ## Infrastructure 
 
 ## Procédures
-
 
 ### Mise en place de ESXi
 - Pour commencer, il faut se rendre sur le site web de VMWare pour télécharger l'[iso d'installation de VMware ESXi](https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7):  
@@ -54,7 +53,7 @@ Au démarrage, il faut accéder aux boot options en pressant shift+o dans les 5 
 ```
 >runweasel cdromboot systemMediaSize=min
 ```
-#### **Explication**
+#### **Explication** [^3][^4][^5][^6]
 ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-dessus forcera la taille au min=32GB.
 * Sans systemMediaSize
 ![image](https://user-images.githubusercontent.com/74317937/194709212-6998035e-c983-4e5c-8e38-35ef89301348.png)
@@ -64,35 +63,40 @@ ESXi alloue par défaut 119.9GB à une partition nommée VMFSL, la commande ci-d
 Une fois le problème résolu, vous pouvez créer la seconde machine virtuelle 
 ![image](https://user-images.githubusercontent.com/74317937/194711900-7c1bfa7e-1c67-4561-95f9-58583931a9e4.png)
 
-Installation des VM
+### Installation des VM
 
 Lancez la machine choisie et procédez à l'installation de centos 7.
+##Quentin
 
- 
+N'oubliez pas d'établir la connexion dans la partie "réseau et nom d'hôte"
 ![image](https://user-images.githubusercontent.com/74317937/194844609-3ef3c9c6-8658-4676-8609-21ccb7f86567.png)
 
+### Installation des packages appropriés
 
-### Configuration du vswitch 
 
-![image](https://user-images.githubusercontent.com/74317937/194712725-504bd759-456c-4d53-a664-6d4db65b0ff9.png)
-
-###Switch
-![image](https://user-images.githubusercontent.com/74317937/194776273-71bab60e-aae7-4c42-b5b1-22c7c5dd038c.png)
+### Configuration du Switch 
+Rendez-vous dans l'onglet Mise en réseau des machines virtuelles et cliquez sur "Ajouter un groupe de ports"
 ![image](https://user-images.githubusercontent.com/74317937/194776288-0f857a84-4766-4a83-ae71-0f14eae6a44f.png)
+
+Donnez-lui un nom et complétez son ID
+![image](https://user-images.githubusercontent.com/74317937/194776273-71bab60e-aae7-4c42-b5b1-22c7c5dd038c.png)
+
+Modifiez les paramètres des VM client et serveur web afin qu'elles soient dans leur groupes de ports respectifs
 ![image](https://user-images.githubusercontent.com/74317937/194776361-4facbc60-0853-4d76-a801-ff0adca25b90.png)
 ![image](https://user-images.githubusercontent.com/74317937/194776402-520ec4b4-5731-40f8-823d-eff0e148a245.png)
 
-### Création d'une troisième VM 
-On procède comme pour les VM précédentes 
+### Création d'une troisième VM et activation du routage
+On procède comme pour les VM précédentes pour créer et installer la troisième VM qui fera office de routeur 
+![image](https://user-images.githubusercontent.com/74317937/194926267-c13b9d8f-8665-4076-90c4-17351a5ebf26.png)
 
 ## Ressources  
 - fichier ISO d’installation de vmware ESXi 
 - fichier ISO d’installation de centos 7
 
 ## Sources
-- https://en.wikipedia.org/wiki/VMware_ESXi
-- https://www.ionos.fr/digitalguide/serveur/know-how/esxi/
-- https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html
-- https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers
-- https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/
-- https://www.youtube.com/watch?v=qUgOwMheJcE
+[^1] https://en.wikipedia.org/wiki/VMware_ESXi
+[^2] https://www.ionos.fr/digitalguide/serveur/know-how/esxi/
+[^3] https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html
+[^4] https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers
+[^5] https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/
+[^6] https://www.youtube.com/watch?v=qUgOwMheJcE
