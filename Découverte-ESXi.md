@@ -113,6 +113,10 @@ Modifiez les paramètres des VM client et serveur web afin qu'elles soient dans 
 ### Création d'une troisième VM et activation du routage
 On procède comme pour les VM précédentes pour créer et installer la troisième VM qui fera office de routeur 
 ![image](https://user-images.githubusercontent.com/74317937/194926267-c13b9d8f-8665-4076-90c4-17351a5ebf26.png)
+On ajoute deux adaptateurs réseau pour permettre au routeur de pouvoir communiquer entre les vlans
+![image](https://user-images.githubusercontent.com/74317937/195035104-5f7c20cf-0e6e-4a23-b538-17c26a7d23d5.png)
+![image](https://user-images.githubusercontent.com/74317937/195035273-a5be6161-f057-4a74-a08e-697630c9eac9.png)
+
 Pour activer le routage IP sur centos 7, il faut : 
 * Dans le fichier /etc/sysctl.conf, ajoutez la ligne ou modifiez-la si elle existe déjà `net.ipv4.ip_forward = 1`
 * Lancez la commande `sysctl -p /etc/sysctl.conf`
