@@ -75,6 +75,14 @@ Une fois l'installation de centos effectuée, assurez-vous de bien indiquer un m
 ![Capture d’écran 2022-10-10 123759](https://user-images.githubusercontent.com/71373028/194940114-cbcdf8b9-a467-452f-8f3e-c299ba1dbb86.jpg)
 
 ### Installation des packages appropriés
+- Pour le client : 
+  - Il faut installer un navigateur web pour tester la connection avec le serveur web =>
+     `yum install lynx`
+- Pour le serveur web : 
+  - Il faut installer un serveur web pour heberger un site web => 
+     `yum install httpd`  
+ 
+
 
 
 ### Adressage des adresses IP
