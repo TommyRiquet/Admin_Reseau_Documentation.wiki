@@ -78,7 +78,16 @@ Une fois l'installation de centos effectuée, assurez-vous de bien indiquer un m
 
 
 ### Adressage des adresses IP
-Dans la console de chaque machine, tapez la commande `sudi nmtui`
+Dans la console de chaque machine, tapez la commande `sudo nmtui`  
+![image](https://user-images.githubusercontent.com/71312500/195029301-ff275e50-0d30-4e8d-935d-bf05b1594748.png)  
+
+Selectionner <Modifier...>  
+![image](https://user-images.githubusercontent.com/71312500/195029715-5de7e3a7-526b-4151-92a6-3ba4c5bad16a.png)
+
+Modifier ensuite l'adresse ipv4 pour correspondre avec votre vlan  
+![image](https://user-images.githubusercontent.com/71312500/195030258-cfb807d7-08eb-41de-8c41-7338ff71b00a.png)
+
+
 
 ### Configuration du Switch 
 Rendez-vous dans l'onglet Mise en réseau des machines virtuelles et cliquez sur "Ajouter un groupe de ports"
