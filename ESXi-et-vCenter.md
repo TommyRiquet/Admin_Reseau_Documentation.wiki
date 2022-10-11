@@ -1,6 +1,3 @@
-### Hiérarchie
-### Datastore
-### Consignes
 Connectez-vous sur OpenVPN.  
 Rendez-vous sur HTTPS://vcenter.ephec-ti.lab et connectez-vous-y.  
 ![image](https://user-images.githubusercontent.com/71312500/195136556-040665e1-3e32-4fa7-be8e-8054835ae7be.png)  
