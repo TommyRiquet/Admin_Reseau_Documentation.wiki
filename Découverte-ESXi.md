@@ -122,9 +122,9 @@ Pour activer le routage IP sur centos 7, il faut :
 - fichier ISO d’installation de centos 7
 
 ## Sources
-[^1]: https://en.wikipedia.org/wiki/VMware_ESXi  
-[^2]: https://www.ionos.fr/digitalguide/serveur/know-how/esxi/  
-[^3]: https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html  
-[^4]: https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers  
-[^5]: https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/  
-[^6]: https://www.youtube.com/watch?v=qUgOwMheJcE  
+https://en.wikipedia.org/wiki/VMware_ESXi  
+https://www.ionos.fr/digitalguide/serveur/know-how/esxi/  
+https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html  
+https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers  
+https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/  
+https://www.youtube.com/watch?v=qUgOwMheJcE  
