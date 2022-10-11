@@ -22,9 +22,26 @@ Créez un nouveau cluster dans le datacenter en ajoutant les fonctionnalités DR
 Ajoutez-y les 2 ESX. 
 ![image](https://user-images.githubusercontent.com/71312500/195137023-fb1f71d7-c739-4411-ba1f-bcfcaa61b698.png)
 
-Questions
-1. Quelle est la différence entre le clone des machines et les templates dans vcenter?
-Pourquoi les templates n'ont pas été utilisés dans ce cas?
-2. Qu'est-ce que les fontionnalités DRS et HA que vous avez activé. Ces deux fonctions dépendent de vMotion, de quoi s'agit-il? 
+### Questions
+**1. Quelle est la différence entre le clone des machines et les templates dans vcenter?
+Pourquoi les templates n'ont pas été utilisés dans ce cas?** 
+  
+Un clone est une copie exacte qui va fonctionner indépendamment.  
+Un template est une image d'une VM qui ne peut pas fonctionner indépendamment.
+ 
+Les deux technologies sont assez similaires mais présentent des différences au niveau de la portée et de l'utilisation prévue.    
+On va utiliser le clone pour différents types de tests, car elles n'influenceront pas la machine parente. Les templates, en leur attribuant les autorisations adéquates peuvent être déployées massivement en tant que nouvelles machines virtuelles utilisées dans les environnements de production. 
+ 
+Nous n'avons pas utilisé des templates car nos VM doivent pouvoir fonctionner indépendamment de leur machine parente.
 
+**2. Qu'est-ce que les fonctionnalités DRS et HA que vous avez activées. Ces deux fonctions dépendent de vMotion, de quoi s'agit-il?**  
+ 
+vMotion permet de déplacer une VM en exécution sur une autre ressource au sein du même cluster.
+  
+On utilise vSphere HA avec DRS(Distributed Resource Scheduler) pour équilibrer la charge au niveau du cluster lors du basculement automatique d'une ou plusieurs VM. Sa priorité  est la disponibilité immédiate des VM quand celles-ci redémarrent après le basculement.  
 
+### Sources
+https://www.diskinternals.com/vmfs-recovery/vmware-template-vs-clone/
+https://docs.vmware.com/en/VMware-vSphere/6.0/com.vmware.vsphere.hostclient.doc/GUID-F40130B0-0194-4A41-91FA-1A967721924B.html
+https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster.
+https://docs.vmware.com/fr/VMware-vSphere/7.0/com.vmware.vsphere.avail.doc/GUID-1D8B1384-59A4-41E2-AF05-697FC06D9EF9.html#:~:text=L'utilisation%20de%20vSphere%20HA,virtuelles%20sur%20d'autres%20h%C3%B4tes.
