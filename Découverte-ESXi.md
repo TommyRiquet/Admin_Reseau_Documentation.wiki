@@ -127,10 +127,29 @@ Pour activer le routage IP sur centos 7, il faut :
 - fichier ISO d’installation de vmware ESXi 
 - fichier ISO d’installation de centos 7
 
-## Sources
-https://en.wikipedia.org/wiki/VMware_ESXi  
-https://www.ionos.fr/digitalguide/serveur/know-how/esxi/  
-https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html  
-https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers  
-https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/  
-https://www.youtube.com/watch?v=qUgOwMheJcE  
+## Bibliographie
+
+"_VMWare ESXi_", wikipedia.org, https://en.wikipedia.org/wiki/VMware_ESXi   (consulté le 10/10/2022)
+       ** Résumé : Page Wikipedia décrivant ESXi
+       ** Avis sur la ressource : Très bonne source
+
+"_Ionos_", ionos.fr, https://www.ionos.fr/digitalguide/serveur/know-how/esxi/   (consulté le 10/10/2022)
+       ** Résumé : Page Web expliquant ce qu'est ESXi et comment il fonctionne
+       ** Avis sur la ressource : Très bien expliqué mais pas assez complêt 
+
+"_Changing the default size of the esc osdata volume_", williamlam.com, https://williamlam.com/2020/05/changing-the-default-size-of-the-esx-osdata-volume-in-esxi-7-0.html    (consulté le 10/10/2022)
+       ** Résumé : Page Web expliquant comment changer la taille par défaut de la partition de ESXi
+       ** Avis sur la ressource : Pas assez bien détaillé
+
+"_Boot option to configure the size of ESXi system partitions_", vmware.com, https://kb.vmware.com/s/article/81166#:~:text=The%20systemMediaSize%20boot%20option%20accepts,space%2C%20for%20multi%2Dterabyte%20servers   (consulté le 10/10/2022)
+       ** Résumé : Page Web expliquant comment changer la taille par défaut de la partition de ESXi
+       ** Avis sur la ressource : Bonne source en anglais
+
+"_Forcer la création d'une partition_", linuxtricks.fr, https://www.linuxtricks.fr/news/11-le-sac-de-chips/481-vmware-esxi-forcer-la-creation-d-une-partition-vmfs-l-plus-petite/   (consulté le 10/10/2022)
+       ** Résumé : Page Web expliquant comment forcer la création d'une partition vmfs plus petite 
+       ** Avis sur la ressource : Source détaillé 
+
+"_How to Install VMware ESXi with Smaller OS partition (VMFSL): systemMediaSize_", youtube.com, https://www.youtube.com/watch?v=qUgOwMheJcE    (consulté le 10/10/2022)
+       ** Résumé : Vidéo youtube expliquant la procédure d'installation de ESXi avec une plus petite partition 
+       ** Avis sur la ressource : Assez bien expliqué et visuel car il montre toutes les étapes de la procédure
+
