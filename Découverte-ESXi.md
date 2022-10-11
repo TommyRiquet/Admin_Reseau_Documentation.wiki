@@ -81,6 +81,8 @@ Une fois l'installation de centos effectuée, assurez-vous de bien indiquer un m
 - Pour le serveur web : 
   - Il faut installer un serveur web pour heberger un site web => 
      `yum install httpd`  
+  - Pour demarrer le service httpd => `systemctl start httpd`
+ 
  
 
 
