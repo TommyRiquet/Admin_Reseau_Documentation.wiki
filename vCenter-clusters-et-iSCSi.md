@@ -76,6 +76,19 @@ On remarque que maintenant, le disque est repris dans l'onglet **Device**
 
 ## Validation
 
+Pour valider l'infrastructure : 
+- Création d'une VM sur un des hôtes, voir premier labo
+![image](https://user-images.githubusercontent.com/74317937/201535008-53ed7a38-e13d-4806-aa81-dfdd47f993df.png)
+![image](https://user-images.githubusercontent.com/74317937/201535021-6b7165e3-9860-439f-91e2-6c1edb1b25ae.png)
+![image](https://user-images.githubusercontent.com/74317937/201535273-a1f1ac9f-be44-4317-af63-fd6c8c2da454.png)
+![image](https://user-images.githubusercontent.com/74317937/201535288-236ce826-6d6b-49c8-927e-e5e851528ab8.png)
+![image](https://user-images.githubusercontent.com/74317937/201535371-b71d3356-7aca-48c5-9193-b8ac3b9ba754.png)
+![image](https://user-images.githubusercontent.com/74317937/201535405-16136086-a6a6-4c14-ad3d-8fdf864737a0.png)
+![image](https://user-images.githubusercontent.com/74317937/201535438-08eadc45-7fa7-4cd2-9086-6b7090a58502.png)
+![image](https://user-images.githubusercontent.com/74317937/201535592-cfbfec98-5b76-4e94-a9e2-7a67b0144d9e.png)
+![image](https://user-images.githubusercontent.com/74317937/201535618-8284ab5d-40a2-4b7a-be01-6e05e4ee4f2b.png)
+- Installation d'un Centos8
+
 
 
 
