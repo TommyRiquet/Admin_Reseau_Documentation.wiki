@@ -77,21 +77,43 @@ On remarque que maintenant, le disque est repris dans l'onglet **Device**
 ## Validation
 
 Pour valider l'infrastructure : 
-- Création d'une VM sur un des hôtes, voir premier labo
-![image](https://user-images.githubusercontent.com/74317937/201535008-53ed7a38-e13d-4806-aa81-dfdd47f993df.png)
-![image](https://user-images.githubusercontent.com/74317937/201535021-6b7165e3-9860-439f-91e2-6c1edb1b25ae.png)
-![image](https://user-images.githubusercontent.com/74317937/201535273-a1f1ac9f-be44-4317-af63-fd6c8c2da454.png)
-![image](https://user-images.githubusercontent.com/74317937/201535288-236ce826-6d6b-49c8-927e-e5e851528ab8.png)
-![image](https://user-images.githubusercontent.com/74317937/201535371-b71d3356-7aca-48c5-9193-b8ac3b9ba754.png)
-![image](https://user-images.githubusercontent.com/74317937/201535405-16136086-a6a6-4c14-ad3d-8fdf864737a0.png)
-![image](https://user-images.githubusercontent.com/74317937/201535438-08eadc45-7fa7-4cd2-9086-6b7090a58502.png)
-![image](https://user-images.githubusercontent.com/74317937/201535592-cfbfec98-5b76-4e94-a9e2-7a67b0144d9e.png)
-![image](https://user-images.githubusercontent.com/74317937/201535618-8284ab5d-40a2-4b7a-be01-6e05e4ee4f2b.png)
-- Installation d'un Centos8
+- Création d'une VM sur un des hôtes et Installation de Centos8, voir premier labo 
+ !(https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi)
+
+Quand la machine est installée, on peut alors la migrer vers le deuxième hôte. 
+- Pour ce faire, il suffit de faire clic droit->Migrate
+![image](https://user-images.githubusercontent.com/74317937/201541312-2e6d89c0-8998-44b5-925c-fa63be8b3952.png)
+- Choisissez **Modifier uniquement la ressource de calcul**
+![image](https://user-images.githubusercontent.com/74317937/201541403-4d3eb782-504f-4745-8c7a-6a7a17c2d261.png)
+- Choisissez l'hôte vers lequel on veut migrer
+![image](https://user-images.githubusercontent.com/74317937/201541465-817f6d57-8f74-4796-9c55-1c83ef2cd68a.png)
+- Les autres options par défaut
+![image](https://user-images.githubusercontent.com/74317937/201541490-713c2287-0b93-40c5-92be-ce0af57ce94c.png)
+![image](https://user-images.githubusercontent.com/74317937/201541503-f0d0de5a-c312-4b3e-9715-1c4e9aac134e.png)
+![image](https://user-images.githubusercontent.com/74317937/201541517-ab31d458-e913-4947-8287-c3c7df0ca7fa.png)
+
+#### Avant la migration
+La VM est sur l'hôte avec l'adresse 10.128.2.130
+![image](https://user-images.githubusercontent.com/74317937/201541689-81249da7-4e8b-4c11-abb6-a3f755e552fe.png)
+#### Après la migration
+La VM s'est bien déplacée sur l'autre hôte avec l'adresse 10.128.2.131
+![image](https://user-images.githubusercontent.com/74317937/201541591-808ec312-e85c-488c-b054-96a0b2c87a50.png)
+
+
+
+## Synthèse des concepts iSCSI
+iSCSI (pour Internet Small Computer System Interface) est un protocole qui fonctionne au niveau de la couche de transport. 
+Il permet de faire la liaison entre plusieurs serveurs qui utilisent les mêmes ressources de stockage. Le stockage est alors dit partagé entre les différents clients et serveurs distants tout en donnant l'illusion d'être stocké localement. 
+iSCSI fonctionne au-dessus de TCP et décrit comment doivent être transportés les paquets SCSI. Les commandes SCSI sont encapsulées et envoyées par paquets sur le réseau. De l'autre côté, iSCSI sépare les paquets et récupère les commandes SCSI. Le système d'exploitation
 
 
 
 
+
+Sources : 
+https://fr.wikipedia.org/wiki/ISCSI#:~:text=iSCSI%20est%20une%20abr%C3%A9viation%20de,installations%20de%20stockage%20de%20donn%C3%A9es.
+https://www.techtarget.com/searchstorage/definition/iSCSI
+https://www.cisco.com/c/fr_ca/support/docs/smb/switches/cisco-350-series-managed-switches/smb5353-optimize-internet-small-computer-system-interface-iscsi-traf.pdf
 
 
 
