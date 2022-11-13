@@ -56,6 +56,8 @@ https://vcenter.ephec-ti.lab
 ⚠️ **REMARQUE** : Les disques n'ont pas été repris dans l'onglet **Device** après la procédure **Dynamic Dicovery**. Nous sommes donc passé par la méthode **Static Discovery**
 ![image](https://user-images.githubusercontent.com/74317937/201534445-fb70f77a-4bb0-4a80-85e3-ad4d1932943f.png)
 ![image](https://user-images.githubusercontent.com/74317937/201534453-5d0c864f-5919-46c6-a776-c1194ec1e155.png)
+On remarque que maintenant, le disque est repris dans l'onglet **Device**
+![image](https://user-images.githubusercontent.com/74317937/201534771-315cebed-01b9-400e-8e49-6ebb59e90650.png)
 
 - Pour le premier hôte, on crée un nouveau datastore (la configuration iSCSI du 2ème hôte l'ajoutera automatiquement par détection de l'association LUN/Datastore)
    - On sélectionne Actions->Storage->New Datastore
@@ -70,10 +72,10 @@ https://vcenter.ephec-ti.lab
 - Pour chaque hôte, on configure le vMotion
    - Menu : Configure->Networking VMkernel adapters et ajoutez la fonction vMotion pour le bon adaptateur
 ![image](https://user-images.githubusercontent.com/74317937/201534000-7ac1079c-5ec6-498f-a550-a137be0e5765.png)
-
 ![image](https://user-images.githubusercontent.com/74317937/201534005-1fe2aff2-02b2-4f1c-8981-68f08952a857.png)
 
 ## Validation
+
 
 
 
