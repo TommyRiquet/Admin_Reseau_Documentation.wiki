@@ -16,7 +16,7 @@ Veuillez à bien lire les Labos précédents pour bien comprendre le contexte de
 |3|vCenter clusters et iSCSi|[Lien](https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/vCenter-clusters-et-iSCSi)|
 
 ### Pré-requis
-Tout d'abords, nous devons apporter quelques modifications à notre infrastructure avant de commencer ce labo.
+Tout d'abord, nous devons apporter quelques modifications à notre infrastructure avant de commencer ce labo.
 - Modifier la machine virtuelle de notre ESX pour la connecter sur le port group nommé 'EsxStudents'
 <details>
 <summary>Screenshot</summary>
