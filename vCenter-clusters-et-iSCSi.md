@@ -217,17 +217,17 @@ La VM s'est bien déplacée sur l'autre hôte avec l'adresse 10.128.2.131
 
 
 ## Synthèse des concepts iSCSI
-iSCSI (pour Internet Small Computer System Interface) est un protocole qui fonctionne au niveau de la couche de transport. 
+**iSCSI** (pour Internet Small Computer System Interface) est un protocole qui fonctionne au niveau de la couche de transport. 
 Cette technologie SAN (Storage Area Network) permet de faire la liaison entre plusieurs serveurs qui utilisent les mêmes ressources de stockage. Le stockage est alors dit partagé entre les différents clients et serveurs distants tout en donnant l'illusion d'être stocké localement.   
-iSCSI fonctionne au-dessus de TCP et décrit comment doivent être transportés les paquets SCSI. Les commandes SCSI sont encapsulées et envoyées par paquets sur le réseau. De l'autre côté, iSCSI sépare les paquets et récupère les commandes SCSI qui sont vues par le système d'exploitation comme provenant d'un périphérique local.  
+**iSCSI** fonctionne au-dessus de TCP et décrit comment doivent être transportés les paquets SCSI. Les commandes SCSI sont encapsulées et envoyées par paquets sur le réseau. De l'autre côté, iSCSI sépare les paquets et récupère les commandes SCSI qui sont vues par le système d'exploitation comme provenant d'un périphérique local.  
 Le client, appelé l'**initiator** est responsable de l'initialisation et de la réception des commandes. Les périphériques de stockage de l'autre côté de la connexion sont appelés les **targets**. Pour accéder aux targets, l'hôte utilise les **initiators** qui vont transporter les requêtes et les réponses SCSI entre l'hôte et le target.  
 L'**initiator** et le **target** représentent des noeuds iSCSI qui possèdent un ou plusieurs ports. Ces ports sont les endpoints d'une session iSCSI. On peut les identifier par : 
 * une adresse IP 
 * un nom unique international iSCSI (format IQN)
 * ou un alias
 
-Au niveau sécurité, on peut utiliser des ACL pour limiter l'accès aux ressources de stockage. Le protocole CHAP (Challenge Handshake Authentication Protocol) participe aussi à la sécurité des interfaces iSCSI et au chiffrement des données échangées.  
-On utilise le stockage iSCSI pour ses performances et son coût moindre. Il simplifie également le stockage en réseau. En effet, il suffit de connaître le protocole TCP/IP pour l'installation et la gestion. De plus, TCP/IP étant une technologie non propriétaire et largement utilisée, les périphériques de marques différentes peuvent facilement fonctionner ensemble.
+Au niveau sécurité, on peut utiliser des ACL pour limiter l'accès aux ressources de stockage. Le protocole **CHAP** (Challenge Handshake Authentication Protocol) participe aussi à la sécurité des interfaces iSCSI et au chiffrement des données échangées.    
+On utilise le stockage **iSCSI** pour ses performances et son coût moindre. Il simplifie également le stockage en réseau. En effet, il suffit de connaître le protocole TCP/IP pour l'installation et la gestion. De plus, TCP/IP étant une technologie non propriétaire et largement utilisée, les périphériques de marques différentes peuvent facilement fonctionner ensemble.
 
 
 ## Bibliographie : 
@@ -255,9 +255,3 @@ On utilise le stockage iSCSI pour ses performances et son coût moindre. Il simp
 "_Guide de configuration iSCSI SAN_", vmware.com, https://www.vmware.com/files/fr/pdf/support/VMware-iSCSI-SAN-Configuration-Guide-PG-FR.pdf (consulté le 14/11/2022)  
 ** Résumé : Guide configuration iSCSI  
 ** Avis sur la ressource : Guide très complet mais un peu trop pour ce qui est demandé
-
-
-
-
-## Concepts iSCSI  
-Le protocole iSCSI (Internet Small Computer System Interface) 
