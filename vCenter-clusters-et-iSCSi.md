@@ -1,5 +1,12 @@
 ## Désactivation du HA et du DRS
 Pour une question de performances, on commence par désactiver les 2 fonctionnalités.
+   <details>
+   <summary>Screenshot</summary>
+
+   ![image](https://user-images.githubusercontent.com/74317937/201784409-e82cab9c-6373-486f-87ed-06fff08b3536.png)
+
+   </details>
+
 
 ## Création des LUN iSCSI  
 1. Avant toute chose, il faut se connecter sur l'interface web du TrueNAS à l'aide du User et mot de passe communiqués en classe
