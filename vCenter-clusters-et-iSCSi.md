@@ -2,13 +2,13 @@
 Pour une question de performances, on commence par désactiver les 2 fonctionnalités.
 
 ## Création des LUN iSCSI  
-* Avant toute chose, il faut se connecter sur l'interface web du TrueNAS à l'aide du User et mot de passe communiqués en classe
+1. Avant toute chose, il faut se connecter sur l'interface web du TrueNAS à l'aide du User et mot de passe communiqués en classe
 ``` 
 https://truenas.ephec-ti.labo
 ```
 ![image](https://user-images.githubusercontent.com/74317937/201527548-86898cec-1496-4e9d-aebf-c3f7b7e131f5.png)  
 
-* Ensuite, il s'agit de créer son propre volume de 250GB.  
+2. Ensuite, il s'agit de créer son propre volume de 250GB.  
 Pour ce faire, dans l'onglet 'Storage' et ensuite 'Pool', on choisit le pool 'SAN Students' et on y ajoute un Zvolume de 250GB que l'on nomme dataStore-L2.2! (Cela revient à dire que l'on réserve un espace de stockage). Les autres paramètres sont laissés par défaut.
    <details>
    <summary>Screenshot</summary> 
@@ -17,7 +17,7 @@ Pour ce faire, dans l'onglet 'Storage' et ensuite 'Pool', on choisit le pool 'SA
  
    </details>
 
-* Configuration des paramètres d'authentification CHAP
+1. Configuration des paramètres d'authentification CHAP
    - Cliquez sur Sharing->Block Shares (iSCSI) 
       <details>
 
@@ -35,7 +35,7 @@ Pour ce faire, dans l'onglet 'Storage' et ensuite 'Pool', on choisit le pool 'SA
 
       </details>
 
-* Liez les paramètres d'authentification avec les objets communs aux autres groupes
+1. Liez les paramètres d'authentification avec les objets communs aux autres groupes
    - Cliquez sur Sharing->Block Shares (iSCSI)->Targets et ADD  
       - Complétez le nom de la target 
       - Utilisez le Portal Group ID 1 
@@ -48,18 +48,18 @@ Pour ce faire, dans l'onglet 'Storage' et ensuite 'Pool', on choisit le pool 'SA
 
       </details>
 
-* Ajouter le volume à partager
-  - Cliquez sur Sharing->Block Shares (iSCSI)->Extents et ADD
-      - Complétez le nom de l'extent et Device comme Extent Type
-      - Sélectionnez SAN Students/datastore-L2.2, précédemment créé et précisez 10000 sous LUN RPM 
-      <details>
-      <summary>Screenshot</summary>
+1. Ajouter le volume à partager
+     - Cliquez sur Sharing->Block Shares (iSCSI)->Extents et ADD
+         - Complétez le nom de l'extent et Device comme Extent Type
+         - Sélectionnez SAN Students/datastore-L2.2, précédemment créé et précisez 10000 sous LUN RPM 
+         <details>
+         <summary>Screenshot</summary>
 
-      ![image](https://user-images.githubusercontent.com/74317937/201527386-977bc3f9-be60-4707-ab5b-076ad7ec67f5.png)
+         ![image](https://user-images.githubusercontent.com/74317937/201527386-977bc3f9-be60-4707-ab5b-076ad7ec67f5.png)
 
-      </details>
+         </details>
 
-* Liez le volume au point d'entrée et aux paramètres d'authentification
+1. Liez le volume au point d'entrée et aux paramètres d'authentification
    - Cliquez sur Sharing->Block Shares (iSCSI)->Associated Targets
       - Choisissez le target et le LUN ID (selon la convention précédemment utilisée, ici : 22)
       - Choisissez l'extend créé précédemment
@@ -75,8 +75,9 @@ Cette fois, il faut se connecter sur l'interface web du vcenter avec le login/mo
 ``` 
 https://vcenter.ephec-ti.lab
 ```
-![image](https://user-images.githubusercontent.com/74317937/201527588-0d16a57d-ca70-4607-ab2b-58a841d80c08.png)  
-- Pour chacun des hôtes, il faut monter le LUN créé à l'étape précédente
+![image](https://user-images.githubusercontent.com/74317937/201527588-0d16a57d-ca70-4607-ab2b-58a841d80c08.png) 
+ 
+1. Pour chacun des hôtes, il faut monter le LUN créé à l'étape précédente
    - Cliquez sur Configure->Storage->Storage Adapter et 'Add Software Adapter' pour ajouter un nouvel adaptateur iSCSI
    <details>
    <summary>Screenshots</summary>
@@ -103,24 +104,25 @@ https://vcenter.ephec-ti.lab
 
       </details>
 
-⚠️ **REMARQUE** ⚠️  Les disques n'ont pas été repris dans l'onglet **Device** après la procédure **Dynamic Dicovery**. Nous sommes donc passé par la méthode **Static Discovery**
-<details>
-<summary>Screenshots</summary>
+   ⚠️ **REMARQUE** ⚠️  Les disques n'ont pas été repris dans l'onglet **Device** après la procédure **Dynamic Dicovery**. Nous sommes donc passé par 
+   la méthode **Static Discovery**
+      <details>
+      <summary>Screenshots</summary>
 
-![image](https://user-images.githubusercontent.com/74317937/201534445-fb70f77a-4bb0-4a80-85e3-ad4d1932943f.png)
-![image](https://user-images.githubusercontent.com/74317937/201534453-5d0c864f-5919-46c6-a776-c1194ec1e155.png)
+      ![image](https://user-images.githubusercontent.com/74317937/201534445-fb70f77a-4bb0-4a80-85e3-ad4d1932943f.png)
+      ![image](https://user-images.githubusercontent.com/74317937/201534453-5d0c864f-5919-46c6-a776-c1194ec1e155.png)
 
-</details>
+      </details>
 
-On remarque que maintenant, le disque est repris dans l'onglet **Device**
-<details>
-<summary>Screenshot</summary>
+      On remarque que maintenant, le disque est repris dans l'onglet **Device**
+      <details>
+      <summary>Screenshot</summary>
 
-![image](https://user-images.githubusercontent.com/74317937/201534771-315cebed-01b9-400e-8e49-6ebb59e90650.png)
+      ![image](https://user-images.githubusercontent.com/74317937/201534771-315cebed-01b9-400e-8e49-6ebb59e90650.png)
 
-</details>
+      </details>
 
-- Pour le premier hôte, on crée un nouveau datastore (la configuration iSCSI du 2ème hôte l'ajoutera automatiquement par détection de l'association LUN/Datastore)
+1. Pour le premier hôte, on crée un nouveau datastore (la configuration iSCSI du 2ème hôte l'ajoutera automatiquement par détection de l'association LUN/Datastore)
    - On sélectionne Actions->Storage->New Datastore
    <details>
    <summary>Screenshot</summary>
@@ -145,7 +147,7 @@ On remarque que maintenant, le disque est repris dans l'onglet **Device**
 
       </details>
 
-- Pour chaque hôte, on configure le vMotion
+1. Pour chaque hôte, on configure le vMotion
    - Allez dans Menu : Configure->Networking VMkernel adapters et ajoutez la fonction vMotion pour le bon adaptateur
    <details>
    <summary>Screenshots</summary>
@@ -158,44 +160,44 @@ On remarque que maintenant, le disque est repris dans l'onglet **Device**
 ## Validation
 
 Pour valider l'infrastructure : 
-- Création d'une VM sur un des hôtes et Installation de Centos8, voir le premier [labo]!(https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi)
+- Création d'une VM sur un des hôtes et Installation de Centos8, voir le premier [labo](https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi)
 
 Quand la machine est installée, on peut alors la migrer vers le deuxième hôte. 
 - Pour ce faire, il suffit de faire clic droit->Migrate
-<details>
-<summary>Screenshot</summary>
+   <details>
+   <summary>Screenshot</summary>
 
-![image](https://user-images.githubusercontent.com/74317937/201541312-2e6d89c0-8998-44b5-925c-fa63be8b3952.png)
+   ![image](https://user-images.githubusercontent.com/74317937/201541312-2e6d89c0-8998-44b5-925c-fa63be8b3952.png)
 
-</details>
+   </details>
 
 - Choisissez **Modifier uniquement la ressource de calcul**
-<details>
-<summary>Screenshot</summary>
+   <details>
+   <summary>Screenshot</summary>
 
-![image](https://user-images.githubusercontent.com/74317937/201541403-4d3eb782-504f-4745-8c7a-6a7a17c2d261.png)
+   ![image](https://user-images.githubusercontent.com/74317937/201541403-4d3eb782-504f-4745-8c7a-6a7a17c2d261.png)
 
-</details>
+   </details>
 
 - Choisissez l'hôte vers lequel on veut migrer
-<details>
-<summary>Screenshot</summary>
+   <details>
+   <summary>Screenshot</summary>
 
-![image](https://user-images.githubusercontent.com/74317937/201541465-817f6d57-8f74-4796-9c55-1c83ef2cd68a.png)
+   ![image](https://user-images.githubusercontent.com/74317937/201541465-817f6d57-8f74-4796-9c55-1c83ef2cd68a.png)
 
-</details>
+   </details>
 
 - Les autres options par défaut
-<details>
-<summary>Screenshots</summary>
+   <details>
+   <summary>Screenshots</summary>
 
-![image](https://user-images.githubusercontent.com/74317937/201541490-713c2287-0b93-40c5-92be-ce0af57ce94c.png)
-![image](https://user-images.githubusercontent.com/74317937/201541503-f0d0de5a-c312-4b3e-9715-1c4e9aac134e.png)
-![image](https://user-images.githubusercontent.com/74317937/201541517-ab31d458-e913-4947-8287-c3c7df0ca7fa.png)
+   ![image](https://user-images.githubusercontent.com/74317937/201541490-713c2287-0b93-40c5-92be-ce0af57ce94c.png)
+   ![image](https://user-images.githubusercontent.com/74317937/201541503-f0d0de5a-c312-4b3e-9715-1c4e9aac134e.png)
+   ![image](https://user-images.githubusercontent.com/74317937/201541517-ab31d458-e913-4947-8287-c3c7df0ca7fa.png)
 
-</details>
+   </details>
 
-#### Avant la migration
+### **Avant la migration**
 La VM est sur l'hôte avec l'adresse 10.128.2.130
 <details>
 <summary>Screenshot</summary>
@@ -204,7 +206,7 @@ La VM est sur l'hôte avec l'adresse 10.128.2.130
 
 </details>
 
-#### Après la migration
+### **Après la migration**
 La VM s'est bien déplacée sur l'autre hôte avec l'adresse 10.128.2.131
 <details>
 <summary>Screenshot</summary>
