@@ -231,28 +231,28 @@ On utilise le stockage iSCSI pour ses performances et son coût moindre. Il simp
 
 
 ## Bibliographie : 
-"_ISCSI_", wikipedia.org, https://fr.wikipedia.org/wiki/ISCSI#:~:text=iSCSI%20est%20une%20abr%C3%A9viation%20de,installations%20de%20stockage%20de%20donn%C3%A9es (consulté le 12/11/2022)
+"_ISCSI_", wikipedia.org, https://fr.wikipedia.org/wiki/ISCSI#:~:text=iSCSI%20est%20une%20abr%C3%A9viation%20de,installations%20de%20stockage%20de%20donn%C3%A9es (consulté le 12/11/2022)  
 ** Résumé: Page Wikipédia décrivant ISCSI  
 ** Avis sur la ressource : Net et concis
 
-"_iSCSI (Internet Small Computer System Interface)_", techtarget.com, https://www.techtarget.com/searchstorage/definition/iSCSI (consulté le 12/11/2022)
+"_iSCSI (Internet Small Computer System Interface)_", techtarget.com, https://www.techtarget.com/searchstorage/definition/iSCSI (consulté le 12/11/2022)  
 ** Résumé : Résumé des concepts iSCSI  
 ** Avis sur la ressource : Bien résumé, peut-être un peu trop
 
 "_Optimisez le trafic d'interface SCSI d'Internet
-(iSCSI) sur un commutateur_", cisco.com, https://www.cisco.com/c/fr_ca/support/docs/smb/switches/cisco-350-series-managed-switches/smb5353-optimize-internet-small-computer-system-interface-iscsi-traf.pdf (consulté le 14/11/2022)
+(iSCSI) sur un commutateur_", cisco.com, https://www.cisco.com/c/fr_ca/support/docs/smb/switches/cisco-350-series-managed-switches/smb5353-optimize-internet-small-computer-system-interface-iscsi-traf.pdf (consulté le 14/11/2022)  
 ** Résumé : Configuration sur un commutateur  
 ** Avis sur la ressource : Aspect pratique d'une configuration iSCSI
 
-"_Qu'est-ce que l'iSCSI et comment mettre en place un SAN iSCSI ?_", community.fs.com, https://community.fs.com/fr/blog/iscsi-storage-basics-plan-iscsi-san.html (consulté le 13/11/2022)
+"_Qu'est-ce que l'iSCSI et comment mettre en place un SAN iSCSI ?_", community.fs.com, https://community.fs.com/fr/blog/iscsi-storage-basics-plan-iscsi-san.html (consulté le 13/11/2022)  
 ** Résumé : Explication du concept et de la mise en place    
 ** Avis sur la ressource : Clair mais très résumé
 
-"_Réseau de stockage SAN_", wikipédia.org, https://fr.wikipedia.org/wiki/R%C3%A9seau_de_stockage_SAN (consulté le 13/11/2022)
+"_Réseau de stockage SAN_", wikipédia.org, https://fr.wikipedia.org/wiki/R%C3%A9seau_de_stockage_SAN (consulté le 13/11/2022)  
 ** Résumé : Page Wikipédia sur le réseau de stockage    
 ** Avis sur la ressource : bon rappel sur SAN
 
-"_Guide de configuration iSCSI SAN_", vmware.com, https://www.vmware.com/files/fr/pdf/support/VMware-iSCSI-SAN-Configuration-Guide-PG-FR.pdf (consulté le 14/11/2022)
+"_Guide de configuration iSCSI SAN_", vmware.com, https://www.vmware.com/files/fr/pdf/support/VMware-iSCSI-SAN-Configuration-Guide-PG-FR.pdf (consulté le 14/11/2022)  
 ** Résumé : Guide configuration iSCSI  
 ** Avis sur la ressource : Guide très complet mais un peu trop pour ce qui est demandé
 
