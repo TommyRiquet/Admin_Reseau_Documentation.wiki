@@ -220,22 +220,41 @@ La VM s'est bien déplacée sur l'autre hôte avec l'adresse 10.128.2.131
 iSCSI (pour Internet Small Computer System Interface) est un protocole qui fonctionne au niveau de la couche de transport. 
 Cette technologie SAN (Storage Area Network) permet de faire la liaison entre plusieurs serveurs qui utilisent les mêmes ressources de stockage. Le stockage est alors dit partagé entre les différents clients et serveurs distants tout en donnant l'illusion d'être stocké localement.   
 iSCSI fonctionne au-dessus de TCP et décrit comment doivent être transportés les paquets SCSI. Les commandes SCSI sont encapsulées et envoyées par paquets sur le réseau. De l'autre côté, iSCSI sépare les paquets et récupère les commandes SCSI qui sont vues par le système d'exploitation comme provenant d'un périphérique local.  
-Le client, appelé l'**initiator** est responsable de l'initialisation et de la réception des commandes. Les périphériques de stockage de l'autre côté de la connexion sont appelés les **targets**.
-PAS FINI
+Le client, appelé l'**initiator** est responsable de l'initialisation et de la réception des commandes. Les périphériques de stockage de l'autre côté de la connexion sont appelés les **targets**. Pour accéder aux targets, l'hôte utilise les **initiators** qui vont transporter les requêtes et les réponses SCSI entre l'hôte et le target.  
+L'**initiator** et le **target** représentent des noeuds iSCSI qui possèdent un ou plusieurs ports. Ces ports sont les endpoints d'une session iSCSI. On peut les identifier par : 
+* une adresse IP 
+* un nom unique international iSCSI (format IQN)
+* ou un alias
+
+Au niveau sécurité, on peut utiliser des ACL pour limiter l'accès aux ressources de stockage. Le protocole CHAP (Challenge Handshake Authentication Protocol) participe aussi à la sécurité des interfaces iSCSI et au chiffrement des données échangées.  
+On utilise le stockage iSCSI pour ses performances et son coût moindre. Il simplifie également le stockage en réseau. En effet, il suffit de connaître le protocole TCP/IP pour l'installation et la gestion. De plus, TCP/IP étant une technologie non propriétaire et largement utilisée, les périphériques de marques différentes peuvent facilement fonctionner ensemble.
 
 
+## Bibliographie : 
+"_ISCSI_", wikipedia.org, https://fr.wikipedia.org/wiki/ISCSI#:~:text=iSCSI%20est%20une%20abr%C3%A9viation%20de,installations%20de%20stockage%20de%20donn%C3%A9es (consulté le 12/11/2022)
+** Résumé: Page Wikipédia décrivant ISCSI  
+** Avis sur la ressource : Net et concis
 
+"_iSCSI (Internet Small Computer System Interface)_", techtarget.com, https://www.techtarget.com/searchstorage/definition/iSCSI (consulté le 12/11/2022)
+** Résumé : Résumé des concepts iSCSI  
+** Avis sur la ressource : Bien résumé, peut-être un peu trop
 
+"_Optimisez le trafic d'interface SCSI d'Internet
+(iSCSI) sur un commutateur_", cisco.com, https://www.cisco.com/c/fr_ca/support/docs/smb/switches/cisco-350-series-managed-switches/smb5353-optimize-internet-small-computer-system-interface-iscsi-traf.pdf (consulté le 14/11/2022)
+** Résumé : Configuration sur un commutateur  
+** Avis sur la ressource : Aspect pratique d'une configuration iSCSI
 
+"_Qu'est-ce que l'iSCSI et comment mettre en place un SAN iSCSI ?_", community.fs.com, https://community.fs.com/fr/blog/iscsi-storage-basics-plan-iscsi-san.html (consulté le 13/11/2022)
+** Résumé : Explication du concept et de la mise en place    
+** Avis sur la ressource : Clair mais très résumé
 
+"_Réseau de stockage SAN_", wikipédia.org, https://fr.wikipedia.org/wiki/R%C3%A9seau_de_stockage_SAN (consulté le 13/11/2022)
+** Résumé : Page Wikipédia sur le réseau de stockage    
+** Avis sur la ressource : bon rappel sur SAN
 
-Sources : 
-https://fr.wikipedia.org/wiki/ISCSI#:~:text=iSCSI%20est%20une%20abr%C3%A9viation%20de,installations%20de%20stockage%20de%20donn%C3%A9es.
-https://www.techtarget.com/searchstorage/definition/iSCSI
-https://www.cisco.com/c/fr_ca/support/docs/smb/switches/cisco-350-series-managed-switches/smb5353-optimize-internet-small-computer-system-interface-iscsi-traf.pdf
-https://community.fs.com/fr/blog/iscsi-storage-basics-plan-iscsi-san.html
-https://fr.wikipedia.org/wiki/R%C3%A9seau_de_stockage_SAN
-https://www.vmware.com/files/fr/pdf/support/VMware-iSCSI-SAN-Configuration-Guide-PG-FR.pdf
+"_Guide de configuration iSCSI SAN_", vmware.com, https://www.vmware.com/files/fr/pdf/support/VMware-iSCSI-SAN-Configuration-Guide-PG-FR.pdf (consulté le 14/11/2022)
+** Résumé : Guide configuration iSCSI  
+** Avis sur la ressource : Guide très complet mais un peu trop pour ce qui est demandé
 
 
 
