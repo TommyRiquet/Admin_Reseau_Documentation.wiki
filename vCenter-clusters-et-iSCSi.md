@@ -96,7 +96,7 @@ https://vcenter.ephec-ti.lab
 
       </details>
 
-      - Dans l'onglet **Dynamic Discovery**, on clique sur Add Send Target Server pour ajouter le serveur TrueNAS avec son FQDN 'truenas.san.ephec-ti.labo. Le port est le 3260.
+      - Dans l'onglet **Dynamic Discovery**, on clique sur Add Send Target Server pour ajouter le serveur TrueNAS avec son FQDN **truenas.san.ephec-ti.labo**, son port est le 3260.
       <details>
       <summary>Screenshot</summary>
 
@@ -187,7 +187,7 @@ Quand la machine est installée, on peut alors la migrer vers le deuxième hôte
 
    </details>
 
-- Les autres options par défaut
+- On laisse les autres options par défaut
    <details>
    <summary>Screenshots</summary>
 
@@ -217,8 +217,9 @@ La VM s'est bien déplacée sur l'autre hôte avec l'adresse 10.128.2.131
 
 
 ## Synthèse des concepts iSCSI
-iSCSI (pour Internet Small Computer System Interface) est un protocole qui fonctionne au niveau de la couche de transport. Cette technologie SAN (Storage Area Network) permet de faire la liaison entre plusieurs serveurs qui utilisent les mêmes ressources de stockage. Le stockage est alors dit partagé entre les différents clients et serveurs distants tout en donnant l'illusion d'être stocké localement. 
-iSCSI fonctionne au-dessus de TCP et décrit comment doivent être transportés les paquets SCSI. Les commandes SCSI sont encapsulées et envoyées par paquets sur le réseau. De l'autre côté, iSCSI sépare les paquets et récupère les commandes SCSI qui sont vues par le système d'exploitation comme provenant d'un périphérique local.
+iSCSI (pour Internet Small Computer System Interface) est un protocole qui fonctionne au niveau de la couche de transport. 
+Cette technologie SAN (Storage Area Network) permet de faire la liaison entre plusieurs serveurs qui utilisent les mêmes ressources de stockage. Le stockage est alors dit partagé entre les différents clients et serveurs distants tout en donnant l'illusion d'être stocké localement.   
+iSCSI fonctionne au-dessus de TCP et décrit comment doivent être transportés les paquets SCSI. Les commandes SCSI sont encapsulées et envoyées par paquets sur le réseau. De l'autre côté, iSCSI sépare les paquets et récupère les commandes SCSI qui sont vues par le système d'exploitation comme provenant d'un périphérique local.  
 Le client, appelé l'**initiator** est responsable de l'initialisation et de la réception des commandes. Les périphériques de stockage de l'autre côté de la connexion sont appelés les **targets**.
 PAS FINI
 
@@ -234,6 +235,7 @@ https://www.techtarget.com/searchstorage/definition/iSCSI
 https://www.cisco.com/c/fr_ca/support/docs/smb/switches/cisco-350-series-managed-switches/smb5353-optimize-internet-small-computer-system-interface-iscsi-traf.pdf
 https://community.fs.com/fr/blog/iscsi-storage-basics-plan-iscsi-san.html
 https://fr.wikipedia.org/wiki/R%C3%A9seau_de_stockage_SAN
+https://www.vmware.com/files/fr/pdf/support/VMware-iSCSI-SAN-Configuration-Guide-PG-FR.pdf
 
 
 
