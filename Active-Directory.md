@@ -64,7 +64,7 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 ## 2. Installation d'un Domain Controller sur Windows Server
 #### Création d'une machine virtuelle, commu vu [ici](https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi#mise-en-place-des-vms) précédemment et qui aura le rôle du serveur Windows. 
 - On lui attribue 2 coeurs, 2GO de RAM, 60GO de disque et on choisit l'ISO disponible dans le datastore.
-- Afin de bénéficier d'une interface graphique, on choisit la version standard avec l'option "Dekstop Experience".
+- Afin de bénéficier d'une interface graphique, on choisit la version standard avec l'option "Desktop Experience".
 #### Quand le système est installé : 
 - Installation des VMWare Tools
 
