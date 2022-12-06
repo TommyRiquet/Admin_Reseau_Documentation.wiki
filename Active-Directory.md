@@ -80,7 +80,8 @@ image
  <details>
 <summary>Screenshot</summary>
 
-image
+![Capture d’écran_(1)](https://user-images.githubusercontent.com/74317937/205993677-a4453148-803c-4d89-afce-d90b4a480294.png)
+![Capture d’écran_(2)](https://user-images.githubusercontent.com/74317937/205994447-f8806806-6e12-4167-ab65-6522299f7d64.png)
 
 </details>
 
@@ -89,31 +90,138 @@ image
  <details>
 <summary>Screenshot</summary>
 
-image
+![Capture d’écran_fuseau](https://user-images.githubusercontent.com/74317937/205996360-e673fb35-5204-478b-b150-bf401dba6f62.png)
 
 </details>
 
-- Configuration d'une adresse statique selon le plan suivant : 
+- Configuration d'une adresse ip fixe. En effet, il est indispensable de donner une adresse statique au serveur avant de le convertir en contrôleur de domaine  
 
 <details>
 <summary>Screenshot</summary>
 
-![image](https://user-images.githubusercontent.com/74317937/204148451-2fa51ab1-b344-4671-956e-d225942de60e.png)
+![image](https://user-images.githubusercontent.com/74317937/205996994-9cf1cac8-2abc-4a04-b66b-d068e394555f.png)
+![Capture d’écran_ipv4](https://user-images.githubusercontent.com/74317937/205997876-9493b6b2-6f74-4f69-ac8f-30465e325112.png)
 
 </details>
 
-- configuration des rôles et des features
+- Configuration des rôles et des features.  
 
- <details>
+<details>
 <summary>Screenshot</summary>
 
-image
+![Capture d’écran_(3)](https://user-images.githubusercontent.com/74317937/206001952-7cfd7f1c-36d3-4d2a-a836-9c40f8d5e87f.png)
+![Capture d’écran_(4)](https://user-images.githubusercontent.com/74317937/206011199-ebcd0006-439e-42b4-b288-966c274f6d80.png)
+![Capture d’écran_5](https://user-images.githubusercontent.com/74317937/206007024-39d1e926-4543-4eb4-97f5-2bdc233dc40c.png)
+- Le gestionnaire de serveurs permet de gérer plusieurs serveurs, il faut sélectionner le bon (ici, il ne devrait y en avoir qu'un)  
+
+![Capture d’écran_6](https://user-images.githubusercontent.com/74317937/206011760-3ddebdfd-113c-44a8-a6af-e4d39dfb3aa6.png)
+- Sélection des rôles DHCP, DNS, DFS Namespace et DFS Replication  
+
+![Capture d’écran_7](https://user-images.githubusercontent.com/74317937/206013078-310e36c2-1c40-4bd5-9d9c-d497d0339db9.png)
+![Capture d’écran_8](https://user-images.githubusercontent.com/74317937/206013217-839e2614-be01-4e6c-abec-f9623547e165.png)
+![Capture d’écran_roles](https://user-images.githubusercontent.com/74317937/206013677-9b25d576-573a-476c-8c4a-a03429b91fdc.png)
+![Capture d’écran 2022-11-29 140650](https://user-images.githubusercontent.com/74317937/206014095-401de144-bbd7-464f-abd1-571bbe47c738.png)
+- Pour les fonctionnalités, on prend celles sélectionnées par défaut
+
+![Capture d’écran 2022-11-29 140848](https://user-images.githubusercontent.com/74317937/206014702-b68b2c52-78db-4117-a501-76811f59e245.png)
+- En ce qui concerne les onglets suivants, serveur DHCP, serveur DNS et AD DS, on clique sur suivant  
+
+![Capture d’écran 2022-11-29 141021](https://user-images.githubusercontent.com/74317937/206016173-a9cc39c4-f22e-4368-b2b4-9ae184a9d7e4.png)
+![Capture d’écran 2022-11-29 141059](https://user-images.githubusercontent.com/74317937/206016239-0e1a258f-9526-4e9c-8859-90f021eee032.png)
+![Capture d’écran 2022-11-29 141128](https://user-images.githubusercontent.com/74317937/206016301-93f4172d-bdc1-43f6-b2b8-38dcf38404d4.png)
+- Cliquez sur "Installer" dans l'onglet "Confirmation"  
+
+![Capture d’écran 2022-11-29 141205](https://user-images.githubusercontent.com/74317937/206016666-d374a000-101f-45b1-a5f6-88a9f7006206.png)
+- Fermez l'assistant
+
+![Capture d’écran 2022-11-29 141726](https://user-images.githubusercontent.com/74317937/206017178-fade6d30-be36-4c32-8e08-a37a0432c963.png)
+
+</details>
+
+- Activation du rôle de contrôleur de Domaine
+
+<details>
+<summary>Screenshot</summary>
+
+![Capture d’écran 2022-11-29 142817](https://user-images.githubusercontent.com/74317937/206018006-d353d7b8-c34c-4731-b7d9-82707e00cd50.png)
+- Création d'un nouveau domaine dans une nouvelle forêt (Aucune forêt n'existe à ce stade).  
+On précise le FQDN du nouveau domaine c'est-à-dire son nom DNS
+
+![Capture d’écran 2022-11-29 143140](https://user-images.githubusercontent.com/74317937/206019329-69db472b-e43d-4de4-816e-10c0605eb394.png)
+
+- Choix du niveau fonctionnel du serveur (question de compatibilité), spécification des fonctionnalités du contrôleur de domaine (en cas d'une nouvelle forêt, activation obligatoire du serveur DNS et du Catalogue Global CG) et choix d'un mot de passe pour l'Active Directory Restore Mode (restauration en cas de problème)
+
+![Capture d’écran 2022-11-29 143310](https://user-images.githubusercontent.com/74317937/206023032-c13896bf-6b6b-4643-a28e-076a171173d2.png)
+
+- Vérification de la configuration DNS. Un avertissement apparaît, c'est normal, cliquez sur suivant
+
+![Capture d’écran 2022-11-29 143421](https://user-images.githubusercontent.com/74317937/206024165-0a362cbe-9125-44ae-afb2-fca6ec056436.png)
+
+- Spécification du nom NetBIOS pour des raisons de compatibilité, il n'y a pas de raison de le changer
+
+![Capture d’écran 2022-11-29 143503](https://user-images.githubusercontent.com/74317937/206024761-aca4a326-e0a1-407e-a87f-866cdf2559f4.png)
+- Choix de l'emplacement des dossiers système utilisés par l'Active Directory, on laisse par défaut
+
+![Capture d’écran 2022-11-29 143639](https://user-images.githubusercontent.com/74317937/206025539-c669fe4f-0f54-420a-9eb8-d6f9d1b8a123.png)
+- Vérification des options et de la configuration, cliquez sur installer
+
+![Capture d’écran 2022-11-29 143715](https://user-images.githubusercontent.com/74317937/206026576-c440a0c4-d46a-43ab-b30e-c587c0e639f4.png)
+![Capture d’écran 2022-11-29 143802](https://user-images.githubusercontent.com/74317937/206026608-8fff500f-9bda-4e76-9baa-485d827ad048.png)
+- Redémarrage du serveur
+
+![Capture d’écran 2022-11-29 143950](https://user-images.githubusercontent.com/74317937/206026857-9f75dbbe-2b68-4aa7-802a-1f2954e2a8b8.png)
+
+</details>
+
+- Vérification de l'installation avec les commandes "dcdiag" et "dcdiag/test:DNS" dans l'invit de commandes
+
+<details>
+<summary>Screenshot</summary>
+
+![image](https://user-images.githubusercontent.com/74317937/206028495-db971793-db90-49bb-bb0b-4159cf7af792.png)
+![image](https://user-images.githubusercontent.com/74317937/206028557-13e102c6-1b89-41d3-a08b-174841c18719.png)
+
+</details>
+
+<details>
+<summary>Screenshot</summary>
+
+</details>
+
+<details>
+<summary>Screenshot</summary>
 
 </details>
 
 
+<details>
+<summary>Screenshot</summary>
+
+</details>
 
 
+<details>
+<summary>Screenshot</summary>
+
+</details>
+
+
+<details>
+<summary>Screenshot</summary>
+
+</details>
+
+
+<details>
+<summary>Screenshot</summary>
+
+</details>
+
+
+<details>
+<summary>Screenshot</summary>
+
+</details>
 
 
 
