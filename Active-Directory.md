@@ -183,19 +183,51 @@ On précise le FQDN du nouveau domaine c'est-à-dire son nom DNS
 
 </details>
 
+
+## 3. Gestion de l'AD avec la console ADUC
+La console ADUC (Active Directory Users and COmputers) permet la gestion des objets utilisateurs et ordinateurs, des groupes d'utilisateurs et ordinateurs et l'organisation en OU (Organizational Unit) des objets.  
+
+- Gestion des objets de l'Active Directory depuis le menu Tools dans le Server Manager. 
+Ouvrez la fenêtre "Active Directory Users and Computers"
+
 <details>
 <summary>Screenshot</summary>
+
+![image](https://user-images.githubusercontent.com/74317937/206032546-72fa6be3-c7f1-461a-ae97-779f2f27b363.png)
+![image](https://user-images.githubusercontent.com/74317937/206035435-90a860cb-222c-451d-a0dc-18175f58c009.png)
+
 
 </details>
 
+- Création des OU  
+La structure des OU est à gauche (S) et leur contenu à droite (C).    
+Les OU Users, Computers et Groups dans la structure à gauche sont créés par défaut. Recréez une OU à l'intérieur de chacune de ces OU.   
+Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le contenu à droite 
+
 <details>
 <summary>Screenshot</summary>
+
+![InkedOU](https://user-images.githubusercontent.com/74317937/206035951-14dc37af-c801-401d-83b8-6e0ef5e39299.jpg)
+- Création d'une nouvelles OU Utilisateur  
+
+![image](https://user-images.githubusercontent.com/74317937/206038768-a091a521-e6a3-4060-ba45-722c04b7255e.png)
+- Création d'une nouvelle OU Groupes
+
+![image](https://user-images.githubusercontent.com/74317937/206038343-2f41ede3-da78-408b-9fc4-32e7694f48a2.png)
+- Création d'une nouvelle OU Ordinateurs
+
+image pour OU ordi
 
 </details>
 
 
+
 <details>
 <summary>Screenshot</summary>
+
+
+
+
 
 </details>
 
