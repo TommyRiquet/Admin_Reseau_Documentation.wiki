@@ -185,7 +185,7 @@ On précise le FQDN du nouveau domaine c'est-à-dire son nom DNS
 
 
 ## 3. Gestion de l'AD avec la console ADUC
-La console ADUC (Active Directory Users and COmputers) permet la gestion des objets utilisateurs et ordinateurs, des groupes d'utilisateurs et ordinateurs et l'organisation en OU (Organizational Unit) des objets.  
+La console ADUC (Active Directory Users and Computers) permet la gestion des objets utilisateurs et ordinateurs, des groupes d'utilisateurs et ordinateurs et l'organisation en OU (Organizational Unit) des objets.  
 
 - Gestion des objets de l'Active Directory depuis le menu Tools dans le Server Manager. 
 Ouvrez la fenêtre "Active Directory Users and Computers"
@@ -211,39 +211,51 @@ Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le cont
 - Création d'une nouvelles OU Utilisateur  
 
 ![image](https://user-images.githubusercontent.com/74317937/206038768-a091a521-e6a3-4060-ba45-722c04b7255e.png)
-- Création d'une nouvelle OU Groupes
+- Création d'une nouvelle OU Groupes et une nouvelle OU Ordinateurs
 
 ![image](https://user-images.githubusercontent.com/74317937/206038343-2f41ede3-da78-408b-9fc4-32e7694f48a2.png)
-- Création d'une nouvelle OU Ordinateurs
-
-image pour OU ordi
 
 </details>
 
-
+- Création d'un nouvel utilisateur (appelons-le Kevin) dans l'OU Utilisateurs fraîchement créée
 
 <details>
 <summary>Screenshot</summary>
 
-
-
-
+![image](https://user-images.githubusercontent.com/74317937/206925364-42f7ead9-230a-4106-88ea-37865ee49ba1.png)
+![image](https://user-images.githubusercontent.com/74317937/206925590-7ee5c020-18db-4050-8d64-d144a0b463b2.png)
 
 </details>
 
+- Création d'un groupe "étudiants" dans l'OU Groupes 
 
 <details>
 <summary>Screenshot</summary>
 
+![image](https://user-images.githubusercontent.com/74317937/206925620-faa96026-6dfd-4e3c-89ec-8b7a791f06f0.png)
+![image](https://user-images.githubusercontent.com/74317937/206925656-087c9a5f-66e0-4e0c-a400-2254587de7b4.png)
+
 </details>
 
+- Ajout de l'utilisateur "Kevin" dans le groupe "étudiants"
 
 <details>
 <summary>Screenshot</summary>
 
+- Double-cliquez sur "étudiants" et choisissez l'onglet "membres" dans les onglets 
+
+![image](https://user-images.githubusercontent.com/74317937/206926187-bbe436a7-a438-4145-9b45-bb8593c76d3c.png)
+- Cliquez sur ajouter pour ajouter un objet dans le groupe "étudiants"
+
+![image](https://user-images.githubusercontent.com/74317937/206926210-f808bd73-fee9-4a6e-8985-f4deac5d96a5.png)
+- Ajoutez l'objet Utilisateur "Kevin" et appliquez
+
+![image](https://user-images.githubusercontent.com/74317937/206926299-cf3c8fd9-8cf1-4afc-8739-a8d054eb0e26.png)
+![image](https://user-images.githubusercontent.com/74317937/206926302-023a415d-f423-4343-b3f2-eb13068518cd.png)
+
 </details>
 
-
+-
 <details>
 <summary>Screenshot</summary>
 
