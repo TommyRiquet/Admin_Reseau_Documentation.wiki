@@ -261,6 +261,12 @@ Pour ce faire, on ne passe pas par l'ADUC comme on a fait précédemment pour l'
 <details>
 <summary>Screenshot</summary>
 
+![image](https://user-images.githubusercontent.com/74317937/207135080-af9d9994-39fd-43a9-8f15-6c80ea2a8976.png)
+![image](https://user-images.githubusercontent.com/74317937/207135322-59831a52-685c-4006-aeed-ab8d4b3b88f0.png)
+![image](https://user-images.githubusercontent.com/74317937/207136296-7b73e1b5-d302-4ec0-a90b-ad11c9c3df6e.png)
+![image](https://user-images.githubusercontent.com/74317937/207136390-18f4d834-0aeb-4259-bcd7-327f02c80913.png)
+![image](https://user-images.githubusercontent.com/74317937/207139995-1b041b1f-6663-4faa-8a0f-f98e6826e898.png)
+
 </details>
 
 
