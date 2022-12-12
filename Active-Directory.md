@@ -196,7 +196,6 @@ Ouvrez la fenêtre "Active Directory Users and Computers"
 ![image](https://user-images.githubusercontent.com/74317937/206032546-72fa6be3-c7f1-461a-ae97-779f2f27b363.png)
 ![image](https://user-images.githubusercontent.com/74317937/206035435-90a860cb-222c-451d-a0dc-18175f58c009.png)
 
-
 </details>
 
 - Création des OU  
@@ -255,7 +254,10 @@ Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le cont
 
 </details>
 
--
+- Ajout d'un objet ordinateur dans l'Active Directory  
+Pour ce faire, on ne passe pas par l'ADUC comme on a fait précédemment pour l'objet groupe "étudiant" ou l'objet utilisateur "Kevin"
+- Création d'une VM comme vu précédemment [ici](https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi#mise-en-place-des-vms) qui sera notre poste client (VM Windows)
+- 
 <details>
 <summary>Screenshot</summary>
 
