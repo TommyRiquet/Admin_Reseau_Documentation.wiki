@@ -320,12 +320,26 @@ Pour ce faire, on ne passe pas par l'ADUC comme fait précédemment pour l'objet
 
 </details>
 
+- On peut se connecter sur ce poste client avec l'administrateur renseigné plus haut
+
+<details>
+<summary>Screenshot</summary>
+
+![image](https://user-images.githubusercontent.com/74317937/207460891-a853f6a8-6e80-40fa-b417-e472b2b30722.png)
+![image](https://user-images.githubusercontent.com/74317937/207460838-67c49891-5c0f-4a7a-8609-635ffe3ddd88.png)
+
+</details>
+
+## Présentation de NTP
+NTP pour Network Time Protocol, est un protocol qui permet de synchroniser l'horloge d'un ordinateur avec celle d'un serveur de référence en utilisant le Coordinated Universal Time fourni par des horloges de haute précision.  
+Ce protocole est basé sur UDP et utilise le port 123, il améliore la coordination et l'efficacité des réseaux.
+
+
 
 <details>
 <summary>Screenshot</summary>
 
 </details>
-
 <details>
 <summary>Screenshot</summary>
 
@@ -342,12 +356,9 @@ Pour ce faire, on ne passe pas par l'ADUC comme fait précédemment pour l'objet
 <summary>Screenshot</summary>
 
 </details>
-<details>
-<summary>Screenshot</summary>
-
-</details>
 
 
-
+### Sources : 
+Wikipédia, Network Time Protocol, consulté le 13-12-2023, de https://fr.wikipedia.org/wiki/Network_Time_Protocol
 
  
