@@ -63,7 +63,7 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 
 ## 2. Installation d'un Domain Controller sur Windows Server
 #### Création d'une machine virtuelle, commu vu [ici](https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi#mise-en-place-des-vms) précédemment et qui aura le rôle du serveur Windows. 
-- On lui attribue 2 coeurs, 2GO de RAM, 60GO de disque et on choisit l'ISO disponible dans le datastore.
+- On lui attribue 2 coeurs, 2GO de RAM, 60GO de disque et on choisit l'ISO Windows disponible dans le datastore.
 - Afin de bénéficier d'une interface graphique, on choisit la version standard avec l'option "Desktop Experience".
 #### Quand le système est installé : 
 - Installation des VMWare Tools
@@ -83,8 +83,6 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 - Redémarrez
 ![image](https://user-images.githubusercontent.com/74317937/207304739-858a72d0-a89f-4281-95fe-906b5f9bbeea.png)
 
-
- 
 
 </details>
 
@@ -196,12 +194,11 @@ On précise le FQDN du nouveau domaine c'est-à-dire son nom DNS
 
 </details>
 
-
 ## 3. Gestion de l'AD avec la console ADUC
 La console ADUC (Active Directory Users and Computers) permet la gestion des objets utilisateurs et ordinateurs, des groupes d'utilisateurs et ordinateurs et l'organisation en OU (Organizational Unit) des objets.  
 
 - Gestion des objets de l'Active Directory depuis le menu Tools dans le Server Manager. 
-Ouvrez la fenêtre "Active Directory Users and Computers"
+Ouvrez la fenêtre **"Active Directory Users and Computers"**
 
 <details>
 <summary>Screenshot</summary>
@@ -211,7 +208,7 @@ Ouvrez la fenêtre "Active Directory Users and Computers"
 
 </details>
 
-- Création des OU  
+- Création des **OU**  
 La structure des OU est à gauche (S) et leur contenu à droite (C).    
 Les OU Users, Computers et Groups dans la structure à gauche sont créés par défaut. Recréez une OU à l'intérieur de chacune de ces OU.   
 Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le contenu à droite 
@@ -220,10 +217,10 @@ Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le cont
 <summary>Screenshot</summary>
 
 ![InkedOU](https://user-images.githubusercontent.com/74317937/206035951-14dc37af-c801-401d-83b8-6e0ef5e39299.jpg)
-- Création d'une nouvelles OU Utilisateur  
+- Création d'une nouvelle OU **Utilisateurs**  
 
 ![image](https://user-images.githubusercontent.com/74317937/206038768-a091a521-e6a3-4060-ba45-722c04b7255e.png)
-- Création d'une nouvelle OU Groupes et une nouvelle OU Ordinateurs
+- Création d'une nouvelle OU **Groupes** et une nouvelle OU **Ordinateurs**
 
 ![image](https://user-images.githubusercontent.com/74317937/206038343-2f41ede3-da78-408b-9fc4-32e7694f48a2.png)
 
@@ -254,31 +251,65 @@ Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le cont
 <details>
 <summary>Screenshot</summary>
 
-- Double-cliquez sur "étudiants" et choisissez l'onglet "membres" dans les onglets 
+- Double-cliquez sur **"étudiants"** et choisissez l'onglet **"membres"** dans les onglets 
 
 ![image](https://user-images.githubusercontent.com/74317937/206926187-bbe436a7-a438-4145-9b45-bb8593c76d3c.png)
-- Cliquez sur ajouter pour ajouter un objet dans le groupe "étudiants"
+- Cliquez sur **ajouter** pour ajouter un objet dans le groupe "étudiants"
 
 ![image](https://user-images.githubusercontent.com/74317937/206926210-f808bd73-fee9-4a6e-8985-f4deac5d96a5.png)
-- Ajoutez l'objet Utilisateur "Kevin" et appliquez
+- Ajoutez l'objet Utilisateur "Kevin" et **appliquez**
 
 ![image](https://user-images.githubusercontent.com/74317937/206926299-cf3c8fd9-8cf1-4afc-8739-a8d054eb0e26.png)
 ![image](https://user-images.githubusercontent.com/74317937/206926302-023a415d-f423-4343-b3f2-eb13068518cd.png)
 
 </details>
 
-- Ajout d'un objet ordinateur dans l'Active Directory  
-Pour ce faire, on ne passe pas par l'ADUC comme on a fait précédemment pour l'objet groupe "étudiant" ou l'objet utilisateur "Kevin"
+## Ajout d'un objet ordinateur dans l'Active Directory  
+Pour ce faire, on ne passe pas par l'ADUC comme fait précédemment pour l'objet groupe "étudiant" ou l'objet utilisateur "Kevin"
 - Création d'une VM comme vu précédemment [ici](https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi#mise-en-place-des-vms) qui sera notre poste client (VM Windows)
-- 
+- Pour joindre un ordinateur à un domaine, on retourne dans l'applet du server manager, là où l'on peut changer le nom de l'ordinateur.
+ 
 <details>
 <summary>Screenshot</summary>
 
-![image](https://user-images.githubusercontent.com/74317937/207135080-af9d9994-39fd-43a9-8f15-6c80ea2a8976.png)
-![image](https://user-images.githubusercontent.com/74317937/207135322-59831a52-685c-4006-aeed-ab8d4b3b88f0.png)
-![image](https://user-images.githubusercontent.com/74317937/207136296-7b73e1b5-d302-4ec0-a90b-ad11c9c3df6e.png)
-![image](https://user-images.githubusercontent.com/74317937/207136390-18f4d834-0aeb-4259-bcd7-327f02c80913.png)
-![image](https://user-images.githubusercontent.com/74317937/207139995-1b041b1f-6663-4faa-8a0f-f98e6826e898.png)
+- On en profite pour configurer l'adressage du poste client dans le même subnet que l'AD et lui configurer le serveur AD comme serveur DNS en cliquant sur l'adresse de l'ethernet0
+- Cliquer sur **Local Server**
+
+![image](https://user-images.githubusercontent.com/74317937/207437561-cf75f6c7-46a4-457a-83cd-5f620261495a.png)
+- Cliquez droit sur **ethernet0** et choisissez **Properties**
+
+![image](https://user-images.githubusercontent.com/74317937/207437993-09893c7f-8eb5-4172-8627-d0171f320dfd.png)
+- Choisissez **Internet Protocol Version 4 (TCP/ipv4)**, cliquez sur **Properties** et complétez les champs comme indiqué
+
+![image](https://user-images.githubusercontent.com/74317937/207446176-d3bcf0fc-51d3-4479-ac3d-d108f03a1ae2.png)
+![image](https://user-images.githubusercontent.com/74317937/207438781-50b45f3b-d201-45fd-ac29-f14706ade6aa.png)
+- Revenez à la première fenêtre et cliquez sur **Computer Name**
+
+![image](https://user-images.githubusercontent.com/74317937/207443374-820c5f78-861b-4a3b-95c5-a4f2cf0f9008.png)
+- Cliquez sur **Change...**
+
+![image](https://user-images.githubusercontent.com/74317937/207444561-67469a0d-5aa6-48e0-9a45-c4df374293ed.png)
+- Et compléter le **Domain** avec le FQDN du domaine
+
+![image](https://user-images.githubusercontent.com/74317937/207444508-1ab93f3a-e692-49c3-844a-b253dc34405c.png)
+
+- Retournez dans la console ADUC de l'AD
+
+![image](https://user-images.githubusercontent.com/74317937/207448315-70945b70-edff-4c3e-964d-b928d27fb8b5.png)
+- Dans **Computers**, cliquer droit sur l'**ordinateur** pour le déplacer dans l'OU **ordinateurs** créé plus tôt
+
+![image](https://user-images.githubusercontent.com/74317937/207451413-b34df4de-382f-4169-b348-8de6435ab292.png)
+![image](https://user-images.githubusercontent.com/74317937/207451524-9b9a41d2-0477-435a-b83c-bb6e6e130127.png)
+   - l'ordinateur a bien été déplacé dans l'OU **ordinateurs**
+![image](https://user-images.githubusercontent.com/74317937/207451755-4fb88f16-1555-4ed8-b534-739207657cf7.png)
+
+- ⚠️ le glisser-déposer dans l'OU n'est pas conseillé
+
+![image](https://user-images.githubusercontent.com/74317937/207451320-f59abbca-c5bb-4ee8-b7b2-0733eaa24a99.png)
+
+
+
+
 
 </details>
 
@@ -286,7 +317,6 @@ Pour ce faire, on ne passe pas par l'ADUC comme on a fait précédemment pour l'
 <details>
 <summary>Screenshot</summary>
 
-![image](https://user-images.githubusercontent.com/74317937/207333557-14f7a555-b27d-4bd3-899b-58f695f7c342.png)
 ![image](https://user-images.githubusercontent.com/74317937/207333693-9b8e44c0-e9a1-44e6-a483-e11e4b1960bd.png)
 ![image](https://user-images.githubusercontent.com/74317937/207333731-0e0c014c-1550-415e-8835-700923486639.png)
 ![image](https://user-images.githubusercontent.com/74317937/207340567-88a68bc2-f44c-40df-bbd1-95cf00ca6438.png)
@@ -297,7 +327,26 @@ Pour ce faire, on ne passe pas par l'ADUC comme on a fait précédemment pour l'
 
 </details>
 
+<details>
+<summary>Screenshot</summary>
 
+</details>
+<details>
+<summary>Screenshot</summary>
+
+</details>
+<details>
+<summary>Screenshot</summary>
+
+</details>
+<details>
+<summary>Screenshot</summary>
+
+</details>
+<details>
+<summary>Screenshot</summary>
+
+</details>
 
 
 
