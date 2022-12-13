@@ -292,44 +292,37 @@ Pour ce faire, on ne passe pas par l'ADUC comme fait précédemment pour l'objet
 - Et compléter le **Domain** avec le FQDN du domaine
 
 ![image](https://user-images.githubusercontent.com/74317937/207444508-1ab93f3a-e692-49c3-844a-b253dc34405c.png)
+- Complétez le nom et le mot de passe d'un utilisateur créé dans l'OU **utilisateurs** et considéré comme l'administrateur. Ce dernier est administrateur sur toutes les machines ajoutées au domaine
 
 ![image](https://user-images.githubusercontent.com/74317937/207333731-0e0c014c-1550-415e-8835-700923486639.png)
-- Complétez le nom et le mot de passe d'un utilisateur créé dans l'OU **utilisateurs** pour l'assigner à l'ordinateur
+- Cliquez **OK** sur le petit message de bienvenue
+
 ![image](https://user-images.githubusercontent.com/74317937/207340567-88a68bc2-f44c-40df-bbd1-95cf00ca6438.png)
+- Acceptez de redémarrer pour appliquer les changements et cliquez sur **Restart now**
+
 ![image](https://user-images.githubusercontent.com/74317937/207340839-471714e9-ff8a-4c94-a42e-441e4e0e8df6.png)
 ![image](https://user-images.githubusercontent.com/74317937/207341132-68c359ab-ae7e-4a08-8f7d-5661f3b1d14a.png)
 
-- Retournez dans la console ADUC de l'AD
+- Retournez dans la console ADUC de l'AD. L'objet ordinateur a été créé par défaut dans le conteneur **Computers** de l'AD, on va le déplacer dans l'OU **ordinateurs** créé plus tôt.
 
 ![image](https://user-images.githubusercontent.com/74317937/207448315-70945b70-edff-4c3e-964d-b928d27fb8b5.png)
-- Dans **Computers**, cliquer droit sur l'**ordinateur** pour le déplacer dans l'OU **ordinateurs** créé plus tôt
+- Dans **Computers**, cliquer droit sur l'**ordinateur**
 
 ![image](https://user-images.githubusercontent.com/74317937/207451413-b34df4de-382f-4169-b348-8de6435ab292.png)
 ![image](https://user-images.githubusercontent.com/74317937/207451524-9b9a41d2-0477-435a-b83c-bb6e6e130127.png)
    - l'ordinateur a bien été déplacé dans l'OU **ordinateurs**
+
 ![image](https://user-images.githubusercontent.com/74317937/207451755-4fb88f16-1555-4ed8-b534-739207657cf7.png)
 
 - ⚠️ le glisser-déposer dans l'OU n'est pas conseillé
 
 ![image](https://user-images.githubusercontent.com/74317937/207451320-f59abbca-c5bb-4ee8-b7b2-0733eaa24a99.png)
 
-
-
-
-
 </details>
 
 
 <details>
 <summary>Screenshot</summary>
-
-![image](https://user-images.githubusercontent.com/74317937/207333693-9b8e44c0-e9a1-44e6-a483-e11e4b1960bd.png)
-![image](https://user-images.githubusercontent.com/74317937/207333731-0e0c014c-1550-415e-8835-700923486639.png)
-![image](https://user-images.githubusercontent.com/74317937/207340567-88a68bc2-f44c-40df-bbd1-95cf00ca6438.png)
-![image](https://user-images.githubusercontent.com/74317937/207340839-471714e9-ff8a-4c94-a42e-441e4e0e8df6.png)
-![image](https://user-images.githubusercontent.com/74317937/207341132-68c359ab-ae7e-4a08-8f7d-5661f3b1d14a.png)
-
-
 
 </details>
 
