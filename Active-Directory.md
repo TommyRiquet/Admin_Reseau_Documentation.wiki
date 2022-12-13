@@ -71,7 +71,20 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 <details>
 <summary>Screenshot</summary>
 
-image 
+- Cliquez sur installation de VMWareTools
+![image](https://user-images.githubusercontent.com/74317937/207304380-c1f05d69-754a-4ce0-841a-72ff3b213474.png)
+- Allez dans le gestionnaire de fichier et cliquez
+![image](https://user-images.githubusercontent.com/74317937/207304071-9ded471a-e111-4d01-bd0f-30964150a31d.png)
+![image](https://user-images.githubusercontent.com/74317937/207304140-90cbf7f2-1a8f-4ac0-a9ee-b885d8989659.png)
+- CLiquez sur suivant, suivant, installez
+![image](https://user-images.githubusercontent.com/74317937/207304151-bae5715b-7d8f-4465-af5c-c1cc1753fea4.png)
+- Cliquez sur terminer
+![image](https://user-images.githubusercontent.com/74317937/207304667-d1af34db-c63d-4b16-a456-680a4a259381.png)
+- Redémarrez
+![image](https://user-images.githubusercontent.com/74317937/207304739-858a72d0-a89f-4281-95fe-906b5f9bbeea.png)
+
+
+ 
 
 </details>
 
