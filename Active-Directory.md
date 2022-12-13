@@ -293,6 +293,12 @@ Pour ce faire, on ne passe pas par l'ADUC comme fait précédemment pour l'objet
 
 ![image](https://user-images.githubusercontent.com/74317937/207444508-1ab93f3a-e692-49c3-844a-b253dc34405c.png)
 
+![image](https://user-images.githubusercontent.com/74317937/207333731-0e0c014c-1550-415e-8835-700923486639.png)
+- Complétez le nom et le mot de passe d'un utilisateur créé dans l'OU **utilisateurs** pour l'assigner à l'ordinateur
+![image](https://user-images.githubusercontent.com/74317937/207340567-88a68bc2-f44c-40df-bbd1-95cf00ca6438.png)
+![image](https://user-images.githubusercontent.com/74317937/207340839-471714e9-ff8a-4c94-a42e-441e4e0e8df6.png)
+![image](https://user-images.githubusercontent.com/74317937/207341132-68c359ab-ae7e-4a08-8f7d-5661f3b1d14a.png)
+
 - Retournez dans la console ADUC de l'AD
 
 ![image](https://user-images.githubusercontent.com/74317937/207448315-70945b70-edff-4c3e-964d-b928d27fb8b5.png)
