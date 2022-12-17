@@ -23,11 +23,11 @@ Foreach($Utilisateur in $CSVData){
     $UtilisateurUsername = $Utilisateur.Username
     $UtilisateurPrenom = $Utilisateur.Prenom
     $UtilisateurNom = $Utilisateur.Nom
-    $UtilisateurPassWord = $Utilisateur.Password
+    $UtilisateurPassword = $Utilisateur.Password
 }
 
 # On vérifie l'existence d'un utilisateur 
-if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurLogin})
+if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername})
 {
    # Si l'utilisateur existe
    Write-Warning "L'identifiant $UtilisateurUsername existe déjà dans l'AD"
@@ -42,7 +42,7 @@ else
                     -Surname $UtilisateurNom `
                     -SamAccountName $UtilisateurUsername `
                     -Path "OU=utilisateurs,DC=L2-2,DC=lab" `
-                    -AccountPassword(ConvertTo-SecureString $UtilisateurPassWord -AsPlainText -Force) `
+                    -AccountPassword(ConvertTo-SecureString $UtilisateurPassword -AsPlainText -Force) `
                     -ChangePasswordAtLogon $false `
                     -PasswordNeverExpires $true `
                     -Enabled $true
