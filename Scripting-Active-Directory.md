@@ -26,7 +26,7 @@ Foreach($Utilisateur in $CSVData){
     $UtilisateurPassWord = $Utilisateur.Password
 }
 
-# On vérifie l'existance d'un utilisateur 
+# On vérifie l'existence d'un utilisateur 
 if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurLogin})
 {
    # Si l'utilisateur existe
@@ -37,15 +37,14 @@ else
      # Si l'utilisateur n'existe pas
              New-ADUser -Name "$UtilisateurNom $UtilisateurPrenom" `
                     -DisplayName "$UtilisateurNom $UtilisateurPrenom" `
+                    -DisplayName "$UtilisateurNom $UtilisateurPrenom" `
                     -GivenName $UtilisateurPrenom `
                     -Surname $UtilisateurNom `
-                    -SamAccountName $UtilisateurLogin `
-                    -UserPrincipalName "$UtilisateurLogin@it-connect.local" `
-                    -EmailAddress $UtilisateurEmail `
-                    -Title $UtilisateurFonction `
+                    -SamAccountName $UtilisateurUsername `
                     -Path "OU=utilisateurs,DC=L2-2,DC=lab" `
-                    -AccountPassword(ConvertTo-SecureString $UtilisateurMotDePasse -AsPlainText -Force) `
-                    -ChangePasswordAtLogon $true `
+                    -AccountPassword(ConvertTo-SecureString $UtilisateurPassWord -AsPlainText -Force) `
+                    -ChangePasswordAtLogon $false `
+                    -PasswordNeverExpires $true `
                     -Enabled $true
 
         Write-Output "Création de l'utilisateur : $UtilisateurUsername ($UtilisateurNom $UtilisateurPrenom)"
