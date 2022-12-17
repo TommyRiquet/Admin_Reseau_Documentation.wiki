@@ -79,12 +79,12 @@ Foreach($Utilisateur in $CSVData){
    {
        # Si l'utilisateur existe
        Disable-ADAccount $UtilisateurUsername
-       Write-Warning "L'utilisateur $UtilisateurUsername a été désactivé"
+       Write-Output "L'utilisateur $UtilisateurUsername a été désactivé"
    }
    else
    {
         # Si l'utilisateur n'existe pas
-        Write-Output "L'utilisateur $UtilisateurUsername n'existe pas"
+        Write-Warning "L'utilisateur $UtilisateurUsername n'existe pas"
    }
 }
 
@@ -101,8 +101,24 @@ Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script
 <summary>Script 3</summary>
 
 ```ps1
+# Import du module ActiveDirectory 
+# https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps
+Import-Module ActiveDirectory
 
-test
+$UtilisateurUsername = $args[0] 
+
+# On vérifie l'existence d'un utilisateur 
+if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername} -SearchBase "OU=utilisateurs,DC=l2-2,DC=lab")
+{
+    # Si l'utilisateur existe
+    Unlock-ADAccount $UtilisateurUsername
+    Write-Output "L'utilisateur $UtilisateurUsername a été débloqué"
+}
+else
+{
+    # Si l'utilisateur n'existe pas
+    Write-Warning "L'utilisateur $UtilisateurUsername n'existe pas"
+}
 
 ```
 
