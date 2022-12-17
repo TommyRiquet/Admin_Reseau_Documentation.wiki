@@ -24,16 +24,15 @@ Foreach($Utilisateur in $CSVData){
     $UtilisateurPrenom = $Utilisateur.Prenom
     $UtilisateurNom = $Utilisateur.Nom
     $UtilisateurPassword = $Utilisateur.Password
-}
 
-# On vérifie l'existence d'un utilisateur 
-if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername})
-{
-   # Si l'utilisateur existe
-   Write-Warning "L'identifiant $UtilisateurUsername existe déjà dans l'AD"
-}
-else
-{
+   # On vérifie l'existence d'un utilisateur 
+   if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername})
+   {
+      # Si l'utilisateur existe
+      Write-Warning "L'identifiant $UtilisateurUsername existe déjà dans l'AD"
+   }
+   else
+   {
      # Si l'utilisateur n'existe pas
              New-ADUser -Name "$UtilisateurNom $UtilisateurPrenom" `
                     -DisplayName "$UtilisateurNom $UtilisateurPrenom" `
@@ -48,8 +47,8 @@ else
                     -Enabled $true
 
         Write-Output "Création de l'utilisateur : $UtilisateurUsername ($UtilisateurNom $UtilisateurPrenom)"
+   }
 }
-
 
 ```
 
@@ -65,8 +64,29 @@ Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script
 <summary>Script 2</summary>
 
 ```ps1
+# Import du module ActiveDirectory 
+# https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps
+Import-Module ActiveDirectory
 
-test
+$CSVFile = "C:\Scripts\DISABLE_AD_USERS\Utilisateurs.csv"
+$CSVData = Import-CSV -Path $CSVFile -Delimiter ";" -Encoding UTF8
+
+Foreach($Utilisateur in $CSVData){
+    $UtilisateurUsername = $Utilisateur.Username
+
+   # On vérifie l'existence d'un utilisateur 
+   if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername} -SearchBase "OU=utilisateurs,DC=l2-2,DC=lab")
+   {
+       # Si l'utilisateur existe
+       Disable-ADAccount $UtilisateurUsername
+       Write-Warning "L'utilisateur $UtilisateurUsername a été désactivé"
+   }
+   else
+   {
+        # Si l'utilisateur n'existe pas
+        Write-Output "L'utilisateur $UtilisateurUsername n'existe pas"
+   }
+}
 
 ```
 
