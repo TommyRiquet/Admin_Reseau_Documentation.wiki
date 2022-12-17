@@ -16,7 +16,7 @@ Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script
 # https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps
 Import-Module ActiveDirectory
 
-
+$CSVFile = "C:\Scripts\AD_USERS\Utilisateurs.csv"
 $CSVData = Import-CSV -Path $CSVFile -Delimiter ";" -Encoding UTF8
 
 Foreach($Utilisateur in $CSVData){
