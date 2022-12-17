@@ -95,7 +95,7 @@ Foreach($Utilisateur in $CSVData){
 ### Script 3 : Déblocage des comptes utilisateurs
 Ce script est utilisé pour gérer le déblocage de comptes utilisateurs dans un fichier CSV.  
 Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur.  
-Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script>.ps1 <Chemin-vers-le-csv>.csv```
+Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script>.ps1 <Username-à-débloquer>```
 
 <details>
 <summary>Script 3</summary>
