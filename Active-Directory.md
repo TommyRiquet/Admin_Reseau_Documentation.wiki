@@ -332,18 +332,119 @@ Pour ce faire, on ne passe pas par l'ADUC comme fait précédemment pour l'objet
 
 ## Présentation de NTP
 NTP pour Network Time Protocol, est un protocol qui permet de synchroniser l'horloge d'un ordinateur avec celle d'un serveur de référence en utilisant le Coordinated Universal Time fourni par des horloges de haute précision.  
-Ce protocole est basé sur UDP et utilise le port 123, il améliore la coordination et l'efficacité des réseaux.
+Ce protocole est basé sur UDP et utilise le port 123, il améliore la coordination et l'efficacité des réseaux.  
 
+Les GPO ou Group Policy Objects, permettent de gérer les stratégies de groupe ou GP, Group Policy, qui permettent, elles, la gestion des ordinateurs et des utilisateurs dans un Active Directory.  
+Chaque GP possède un identifiant unique, le GUID (Globally Unique IDentifier) et contrôle certaines actions comme la désactivation de certains exécutables ou l'accès à certains dossiers ou encore restreindre certains risques potentiels.
 
+### Création d'une GPO pour l'activation des paramètres NTP
+La GPMC (Group Policy Management Console) donne la possibilité de gérer de manière centralisée et collective les objets en créant et éditant les GP
 
 <details>
 <summary>Screenshot</summary>
 
+1. Dans le champ de recherche, tapez **gpmc.msc**
+
+![image](https://user-images.githubusercontent.com/74317937/209480103-6e36d7a2-691c-4473-b6b6-d6acfcbfc285.png)  
+2. Dans l'onglet **Gestion de stratégie de groupe, cliquez sur : **Forêt** => **Domaines** => le nom du domaine, ici **L2-2.lab**  
+3. Cliquez droit sur **Default Domain Policy** et choisissez **Modifier**  
+
+![image](https://user-images.githubusercontent.com/74317937/209480673-045dfdaa-05a2-41c7-9629-d7fcf1670c4a.png)  
+4. Dans la **Configuration ordinateur**, cliquez sur **Stratégies** => **Modèles d'administration** => **Système**  
+
+![image](https://user-images.githubusercontent.com/74317937/209480812-4ab2642c-6cb4-456a-a0c5-fa73422edf81.png)  
+5. Tout en bas, cliquez sur **Services de temps Windows** et **Fournisseur de temps**
+
+![image](https://user-images.githubusercontent.com/74317937/209480985-04e319db-942b-4556-a3df-6e4e888cfe99.png)  
+6. Cliquer droit sur le paramètre à modifier
+
+![image](https://user-images.githubusercontent.com/74317937/209481163-b660e7cf-8850-49c6-a08a-aaba00c4c050.png)  
+7. Activez-le 
+
+![image](https://user-images.githubusercontent.com/74317937/209481149-b8168a96-b529-46b5-a9e7-233b321f185b.png)  
+Cliquez sur **Appliquer** et ensuite **OK**
+
+![image](https://user-images.githubusercontent.com/74317937/209481207-cb378a86-75b9-40a5-8953-a6bb96de9dbd.png)  
+8. Faites de même avec les 2 autres paramètres
+9. Les 3 paramètres NTP sont ainsi activés
+
+![image](https://user-images.githubusercontent.com/74317937/209481250-861adf39-e8f0-474d-a224-fe9b494e527b.png)
+
 </details>
+
+### Création d'une GPO pour une politique de complexité des mots de passe
+
 <details>
 <summary>Screenshot</summary>
 
+1. Reprenez les étapes 1 à 3 du point précédent  
+
+2. Dans la configuration de l'ordinateur, cliquez sur **Stratégies** => **Paramètres Windows** => **Paramètres de sécurité**
+
+![image](https://user-images.githubusercontent.com/74317937/209483538-e2890034-6a0a-42ad-9d4f-8cd26b43f212.png)
+
+3. Cliquez sur **Stratégie des comptes* et **Stratégie des mots de passe**
+
+![image](https://user-images.githubusercontent.com/74317937/209483554-14451916-1bed-4940-a239-120594f17c64.png)
+
+4. Cliquez droit sur les stratégies à éditer pour définir d'autres paramètres dans les **Propriétés**
+
+![image](https://user-images.githubusercontent.com/74317937/209483568-649a41a0-27d4-4f9b-a5e8-94c45eba99e6.png)
+
 </details>
+
+
+## RDP
+Remote Desktop Protocol est un protocole déployé par Microsoft qui permet d'utiliser un ordinateur à distance. Par défaut, le serveur écoute sur le port TCP 3389.  
+
+- Dans le gestionnaire de serveur, la fonction **Bureau à distance** est désactivée.  
+ 
+![image](https://user-images.githubusercontent.com/74317937/209483817-f0c64b73-5e6d-4cb9-9852-a44a8e667653.png)
+- Activez-la.  
+
+![image](https://user-images.githubusercontent.com/74317937/209483835-e68630d7-4f16-4a28-a21b-1eac37ba1e5f.png)
+- Cliquez sur **Autorisez les connexions à distance à cet ordinateur**  
+
+![image](https://user-images.githubusercontent.com/74317937/209484026-38f873e9-0a72-417e-afa6-25b921b8faf9.png)
+- Pour autoriser d'autres utilisateurs que l'admin à se connecter à distance, cliquez sur **Sélectionner d'autres utilisateurs**  
+
+![image](https://user-images.githubusercontent.com/74317937/209484069-2cefc14f-4f13-4892-bc96-a6f5e360731f.png)
+- Cliquez sur ajouter  
+
+![image](https://user-images.githubusercontent.com/74317937/209484092-dd0b03f1-ae5e-4ddd-baea-b6808367161d.png)
+- Entrez le nom de l'utilisateur que vous autorisez et cliquez sur **OK**  
+
+![image](https://user-images.githubusercontent.com/74317937/209484129-38beb7b8-c8cc-43e8-9edf-699bcae1d005.png)
+- L'utilisateur a été ajouté, cliquez sur **Valider** et **OK** 
+
+![image](https://user-images.githubusercontent.com/74317937/209484337-7f64722d-ef96-4311-9da2-86e02c3758b4.png)
+- La fonction **Bureau à distance** a bien été activé  
+
+![image](https://user-images.githubusercontent.com/74317937/209484420-7a275c47-7a6b-4779-a7c1-65a4e71446e9.png)
+
+- Sur votre ordinateur, après avoir activé le vpn, tapez RDC dans la fenêtre de recherche en bas à gauche  
+
+![image](https://user-images.githubusercontent.com/74317937/209484455-d218987b-160a-4ee1-ae18-c3bb03311711.png)
+- Dans la fenêtre, indiquez l'adresse IP de l'ordinateur que vous voulez joindre à distance et cliquez sur connexion  
+
+![image](https://user-images.githubusercontent.com/74317937/209484491-6505b027-7898-4762-bacd-f3b652524f6c.png)
+- compte marina
+![image](https://user-images.githubusercontent.com/74317937/209484526-ffc9eef2-509d-4fc8-b4fe-ff05b0fe666b.png)
+- autre compte
+![image](https://user-images.githubusercontent.com/74317937/209484535-03c17c7c-a94f-45fe-abd5-597a8117ca10.png)
+- 
+
+
+
+
+
+
+
+
+
+
+
+
 <details>
 <summary>Screenshot</summary>
 
@@ -359,6 +460,10 @@ Ce protocole est basé sur UDP et utilise le port 123, il améliore la coordinat
 
 
 ### Sources : 
-Wikipédia, Network Time Protocol, consulté le 13-12-2023, de https://fr.wikipedia.org/wiki/Network_Time_Protocol
+- Wikipédia. (n.d.). *Network Time Protocol*. Consulté le 13-12-2022, de https://fr.wikipedia.org/wiki/Network_Time_Protocol
+- Wikipedia. (n.d.). *Stratégie de groupe*. Consulté le 25-12-2022, de https://fr.wikipedia.org/wiki/Strat%C3%A9gie_de_groupe
+- IT-connect. (25-12-2022). *Comment créer sa première GPO?** https://www.it-connect.fr/chapitres/comment-creer-sa-premiere-gpo/
+- Wikipédia. (n.d.). *Remote Desktop Protocol*. Consulté le 25-12-2022, de https://fr.wikipedia.org/wiki/Remote_Desktop_Protocol
+- 
 
  
