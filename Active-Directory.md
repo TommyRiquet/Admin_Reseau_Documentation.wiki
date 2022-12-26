@@ -437,10 +437,10 @@ Cela se fait en 2 étapes :
 - Cliquez sur **Autres choix**  
 
 ![image](https://user-images.githubusercontent.com/74317937/209484526-ffc9eef2-509d-4fc8-b4fe-ff05b0fe666b.png)
-- Indiquez le nom d'un autre utilisateur spécifié avant et le mot de passe  
+- Choisissez **Utiliser un autre compte**  
 
 ![image](https://user-images.githubusercontent.com/74317937/209484535-03c17c7c-a94f-45fe-abd5-597a8117ca10.png)
-- Cliquez sur **OK**  
+- - Indiquez le nom d'un autre utilisateur spécifié avant et le mot de passe, cliquez sur **OK**  
 
 ![image](https://user-images.githubusercontent.com/74317937/209484858-6b5c7432-25d9-4b2e-8fa2-21bb3867d344.png)
 - Acceptez le certificat  
