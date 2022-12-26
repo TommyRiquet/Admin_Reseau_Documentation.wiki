@@ -431,7 +431,7 @@ Cela se fait en 2 étapes :
 2. Sur votre ordinateur, après avoir activé le vpn, tapez RDP dans la fenêtre de recherche en bas à gauche  
 
 ![image](https://user-images.githubusercontent.com/74317937/209485242-5dabc391-e3a3-4c50-8c64-0dafdf1cc7bf.png)
-- Dans la fenêtre, indiquez l'adresse IP de l'ordinateur que vous voulez joindre à distance et cliquez sur connexion  
+- Dans la fenêtre, indiquez le nom ou l'adresse IP de l'ordinateur que vous voulez joindre à distance et cliquez sur connexion  
 
 ![image](https://user-images.githubusercontent.com/74317937/209484491-6505b027-7898-4762-bacd-f3b652524f6c.png)
 - Cliquez sur **Autres choix**  
