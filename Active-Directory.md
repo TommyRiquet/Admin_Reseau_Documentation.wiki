@@ -396,11 +396,15 @@ Cliquez sur **Appliquer** et ensuite **OK**
 
 ## RDP
 Remote Desktop Protocol est un protocole déployé par Microsoft qui permet d'utiliser un ordinateur à distance. Par défaut, le serveur écoute sur le port TCP 3389.  
+Cela se fait en 2 étapes : 
+- Il faut configurer l'ordinateur que l'on souhaite connecter pour qu'il accepte les connexions à distance
+- Il faut ensuite utiliser la fonction **Utiliser le bureau à distance** pour se connecter à l'ordinateur que l'on vient de configurer
 
 <details>
 <summary>Screenshot</summary>
-- Dans le gestionnaire de serveur, la fonction **Bureau à distance** est désactivée.  
-- CLiquez sur **désactivé** pour ouvrir la fenêtre  
+
+1. Dans le gestionnaire de serveur, la fonction **Bureau à distance** est désactivée    
+- CLiquez sur **désactivé** pour ouvrir la fenêtre   
  
 ![image](https://user-images.githubusercontent.com/74317937/209483817-f0c64b73-5e6d-4cb9-9852-a44a8e667653.png)
   
@@ -424,7 +428,7 @@ Remote Desktop Protocol est un protocole déployé par Microsoft qui permet d'ut
 
 ![image](https://user-images.githubusercontent.com/74317937/209484420-7a275c47-7a6b-4779-a7c1-65a4e71446e9.png)
 
-- Sur votre ordinateur, après avoir activé le vpn, tapez RDP dans la fenêtre de recherche en bas à gauche  
+2. Sur votre ordinateur, après avoir activé le vpn, tapez RDP dans la fenêtre de recherche en bas à gauche  
 
 ![image](https://user-images.githubusercontent.com/74317937/209485242-5dabc391-e3a3-4c50-8c64-0dafdf1cc7bf.png)
 - Dans la fenêtre, indiquez l'adresse IP de l'ordinateur que vous voulez joindre à distance et cliquez sur connexion  
