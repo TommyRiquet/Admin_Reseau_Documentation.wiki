@@ -15,20 +15,37 @@ Pour récupérer les informations sur l'hôte 10.0.0.201, tapez :
 L'inconvénient c'est que nous allons récupérer toutes les valeurs des OID de cette adresse IP qui est un noeud.   
 Nous voulons récupérer les informations du système qui a un OID précis, celui de sysDescr, mais qui se perd dans le résultat de la commande ci-dessus et nous ne pouvons pas scroller dans l'invite de commande de la VM.  
 Nous avons 2 solutions : 
-- Suivre index par index le chemin dans la hiérarchie SNMP jusque sysDescr :   
-![image](https://user-images.githubusercontent.com/74317937/210011728-9aa6dbc8-0877-4a6a-a86c-923cb430b783.png)
+- Suivre index par index le chemin dans la hiérarchie SNMP jusque sysDescr : 
+<details>
+<summary>Screenshot</summary> 
  
+![image](https://user-images.githubusercontent.com/74317937/210011728-9aa6dbc8-0877-4a6a-a86c-923cb430b783.png)
+
+</details>
+
 - Cibler l'OID recherché grâce à la commande **snmptranslate** :  
 
 `snmptranslate -On SNMPv2-MIB::sysDescr`  
 
->![image](https://user-images.githubusercontent.com/74317937/210011129-7732089d-199c-4114-83c4-f9fe8cd4d84b.png)  
+<details>
+<summary>Screenshot</summary>
+
+>![image](https://user-images.githubusercontent.com/74317937/210011129-7732089d-199c-4114-83c4-f9fe8cd4d84b.png) 
+
+</details> 
 
 Nous obtenons l'OID voulu qu'on utilise avec la commande **snmpwalk** :  
   
-`snmpwalk -v 2c -c public 10.0.0.201 .1.3.6.1.2.1.1.1`  
+`snmpwalk -v 2c -c public 10.0.0.201 .1.3.6.1.2.1.1.1` 
+
+<details>
+<summary>Screenshot</summary> 
  
 >![image](https://user-images.githubusercontent.com/74317937/210010773-33b51187-8869-400f-8f4e-780612d00ef6.png)
+>![image](https://user-images.githubusercontent.com/74317937/210012489-bdb92e1d-e5b8-4343-b9b5-e5d553a2d2e7.png)
+
+
+</details>
 
 
 
