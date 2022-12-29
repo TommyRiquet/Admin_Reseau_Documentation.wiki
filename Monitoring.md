@@ -2,7 +2,10 @@
 SNMP, pour Simple Network Management Protocol, est un protocole qui permet le monitoring et la supervision d'éléments système et réseau.  
 
 ## Installation de SNMP
-
+- Dans la console de la machine Linux, tapez la commande suivante :   
+`sudo apt update`
+- Tapez ensuite :   
+`sudo apt-get install snmpd-y`
 
 
 
