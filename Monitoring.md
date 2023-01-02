@@ -137,7 +137,7 @@ Une MIB ou Management Information Base est une base de données rattachée à ch
 ![image](https://user-images.githubusercontent.com/74317937/210280584-ea51fa11-a655-41b0-9da6-a0d63e55b8df.png)  
 source : https://www.pcwdld.com/what-is-snmp-and-tutorial#wbounce-modal
 
-</detail>s
+</details>
 
 ### Authentification et community
 ### Les apports de SNMPv3
