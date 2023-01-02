@@ -65,6 +65,8 @@ Nous obtenons l'OID voulu qu'on utilise avec la commande **snmpwalk** :
 
 
 ## Approfondissement
+### OID et MIB
+
 l'OID pour **sysDescr** est .1.3.6.1.2.1.1.1
 ![image](https://user-images.githubusercontent.com/74317937/209993068-815f6cd5-b6fd-4014-bd26-f4ae1ddd54de.png)
 
@@ -82,3 +84,4 @@ By convention, most SNMPv1-v2c equipment ships from the factory with a read-only
 - Sidheeq S. (n.d.). *Gets Labs Done*. Consulté le 29-12-2022, de https://getlabsdone.com/how-to-install-and-configure-snmp-on-ubuntu/
 - die.net. (n.d.) *snmpwalk - Linux man page*. linux.die.net. Consulté le 29-12-2022, de https://linux.die.net/man/1/snmpwalk
 - Temple C. (01-04-2013). *Faire des requêtes SNMP en ligne de commande sous Linux*. blog.cedrictemple.net. Consulté le 29-12-2022, de https://blog.cedrictemple.net/239-faire-des-requetes-snmp-en-ligne-de-commande-sous-linux/
+- Consulté le 01-01-2022, de https://fr.linux-console.net/?p=333#gsc.tab=0
