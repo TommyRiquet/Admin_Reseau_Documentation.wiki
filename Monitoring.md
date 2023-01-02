@@ -44,8 +44,67 @@ Nous obtenons l'OID voulu qu'on utilise avec la commande **snmpwalk** :
 >![image](https://user-images.githubusercontent.com/74317937/210010773-33b51187-8869-400f-8f4e-780612d00ef6.png)
 >![image](https://user-images.githubusercontent.com/74317937/210012489-bdb92e1d-e5b8-4343-b9b5-e5d553a2d2e7.png)
 
+</details>
+
+## LibreNMS
+LibreNMS est une solution open source de supervision d'infrastructure réseau basée sur PHP et qui utilise différents protocoles tels que SNMP, OSPF, ARP, LLDP...     
+Le logiciel permet, entre autres : 
+- la découverte automatique d'un réseau
+- d'avoir un système d'alerte
+- d'avoir une interface pour gérer les données
+- de monitorer les périphériques
+- de lancer des mises à jour
+- ...  
+
+L'installation se fera à l'aide de Docker et de Docker Compose.  
+
+### Docker
+Docker est un outil qui permet de fournir une application dans un conteneur léger, portable et exécutable sur n'importe quel environnement.  
+
+#### Installation
+- Mettez à jour les packages avec la commande suivante : `sudo apt update`  
+- Installez les packages prérequis : `sudo apt install apt-transport-https ca-certificates curl software-properties-common`  
+- Ajoutez la clé GPG de Docker : `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`  
+(GPG est un système de clés publique/privée pour le cryptage et la signature des données)
+- Ajoutez le dépôt Docker : `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"`     
+- Installez Docker via la commande : `sudo apt install docker-ce` 
+- Pour vérifier qu'il est en cours d'exécution, tapez : `sudo systemctl status docker`  
+
+### Docker Compose
+Docker Compose est un outil qui permet de gérer des applications multi-containers sur base d'un fichier YAML regroupant les différentes définitions nécessaires à l'élaboration des environnements.  
+ 
+#### Installation
+- Téléchargez la version 1.26.0 (le fichier exécutable sera enregistré dans /usr/local/bin/docker-compose) :  
+`sudo curl -L "https://github.com/docker/compose/releases/download/1.26.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`  
+- Autorisez docker-compose avec la commande suivante : `sudo chmod +x /usr/local/bin/docker-compose`  
+- Vérifiez l'installation en tapant : `docker-compose --version`  
+>![image](https://user-images.githubusercontent.com/74317937/210272670-ea283165-fbd8-4033-9c1b-49ca868f6d52.png)  
+ 
+### Installation de LibreNMS
+- Créez un dossier librenms : `mkdir librenms`  
+- Changez de répertoire de travail : `cd librenms`  
+- Récupérer le docker librenms qui se trouve dans un fichier .zip : `sudo cdwget https://github.com/librenms/docker/archive/refs/heads/master.zip`  
+- Dézippez-le à l'aide des 2 commandes suivantes :  
+`sudo apt install unzip`  
+`sudo unzip master.zip`  
+- Changez à nouveau de répertoire de travail, là où se trouve docker-compose : `cd docker-master/examples/compose`
+- Définissez un nouveau mot de passe MySql dans .env : `sudo nano .env`  
+<details>
+<summary>Screenshot</summary> 
+
+![image](https://user-images.githubusercontent.com/74317937/210274911-a7fad597-9eca-415a-a52e-fba4b7a37f23.png)
 
 </details>
+
+- Lancez docker-compose : `docker-compose up -d`  
+ 
+
+
+
+ 
+
+
+
 
 
 
@@ -66,15 +125,35 @@ Nous obtenons l'OID voulu qu'on utilise avec la commande **snmpwalk** :
 
 ## Approfondissement
 ### OID et MIB
+L'OID ou Object IDentifier est le numéro qui va permettre d'identifier l'objet géré. Cet identifiant unique qui reprend les caractéristiques spécifiques de l'objet est composé du MIB, de l'objet en question et de l'instance.  
+On retrouve 2 types d'OID : 
+- Scalaire : l'objet définit une seule instance. Ex: le nom du fournisseur
+- Tabulaire : l'objet définit plusieurs instances liées et regroupées au sein du MIB.   
+  
+Une MIB ou Management Information Base est une base de données rattachée à chaque agent SNMP et qui reprend les paramètres de chaque objet sous sa supervision. Cette base de données représente l'ensemble des questions que le NMS (Network Management System) peut demander à l'agent. Ce sont des valeurs standards de statistiques et contrôle mais SNMP peut les compléter avec des valeurs spécifiques (MIB privées).
+<details>
+<summary>Screenshot</summary> 
 
-l'OID pour **sysDescr** est .1.3.6.1.2.1.1.1
-![image](https://user-images.githubusercontent.com/74317937/209993068-815f6cd5-b6fd-4014-bd26-f4ae1ddd54de.png)
+![image](https://user-images.githubusercontent.com/74317937/210280584-ea51fa11-a655-41b0-9da6-a0d63e55b8df.png)  
+source : https://www.pcwdld.com/what-is-snmp-and-tutorial#wbounce-modal
 
-**The “SNMP community string” is like a user ID or password that allows access to a [router's](https://www.paessler.com/router_monitoring) or other device's statistics.
+</detail>s
 
-SNMP community strings are used only by devices which support the SNMPv1 and SNMPv2c protocol. SNMPv3 uses username/password authentication, along with an encryption key.
+### Authentification et community
+### Les apports de SNMPv3
+L'atout de SNMPv3 par rapport aux précédentes versions réside dans l'aspect sécurité et la configuration à distance. La sécurité est désormais axée sur l'utilisateur et non plus sur la community.  
+Il existent 3 niveaux d'authentification basés sur l'authentification de l'utilisateur et le cryptage des messages : 
+- NoAuthNoPriv -> pas d'authentification ni de confidentialité
+- AuthNoPriv -> authentification exigée mais aucun cryptage
+- AuthPriv -> authentification exigée et cryptage
+La version 3 est la moins implémentée des 3 versions car la configuration et l'installation sont complexifiées par les exigences de ces 2 fonctionnalités supplémentaires.   
+### SNMP Traps
+Les traps SNMP sont les alertes qui nécessitent d'être reportées au NMS sans attendre une interrogation de celui-ci.  
+Il y a 2 méthodes d'envoi des trap SNMP : 
+1. Les traps SNMP ont un OID unique, ce qui permet au NMS de les distinguer et les agents stockent leur signification dans des traps MIBs prévues à cet effet.
+2. Les données d'alerte sont déjà dans les traps SNMP qui ont alors le même OID et le NMS doit traiter les informations contenues à l'intérieur.  
+Les traps SNMP sont essentiels pour surveiller le réseau et émettre des alertes en fonction d'évènements prédéfinis tels que la perte de paquets excessives, une latence exagérée, une panne, une PBR (Policy-Based Routing) déficiente ...
 
-By convention, most SNMPv1-v2c equipment ships from the factory with a read-only community string set to “public”. It is standard practice for network managers to change all the community strings to customized values in the device setup.**
 
 ## Sources : 
 - Wipipedia. (n.d.). *Simple Network Management Protocole*. Consulté le 29-12-2022, de https://fr.wikipedia.org/wiki/Simple_Network_Management_Protocol
@@ -82,6 +161,11 @@ By convention, most SNMPv1-v2c equipment ships from the factory with a read-only
 - RDR-IT. (n.d.). *Ubuntu : installer et configurer  le service SNMP*. Consulté le 29-12-2022, de https://rdr-it.com/ubuntu-installer-configurer-service-snmp/#:~:text=Configuration%20du%20service%20SNMP%20sur,deux%20%C3%A9l%C3%A9ments%20dans%20la%20configuration.&text=Ajouter%20une%20communaut%C3%A9.
 - Manageengine. (n.d.). *Principes de base du protocole SNMP*. Consulté le 29-12-2022, de https://www.manageengine.com/fr/network-monitoring/what-is-snmp.html
 - Sidheeq S. (n.d.). *Gets Labs Done*. Consulté le 29-12-2022, de https://getlabsdone.com/how-to-install-and-configure-snmp-on-ubuntu/
-- die.net. (n.d.) *snmpwalk - Linux man page*. linux.die.net. Consulté le 29-12-2022, de https://linux.die.net/man/1/snmpwalk
+- Die.net. (n.d.) *snmpwalk - Linux man page*. linux.die.net. Consulté le 29-12-2022, de https://linux.die.net/man/1/snmpwalk
 - Temple C. (01-04-2013). *Faire des requêtes SNMP en ligne de commande sous Linux*. blog.cedrictemple.net. Consulté le 29-12-2022, de https://blog.cedrictemple.net/239-faire-des-requetes-snmp-en-ligne-de-commande-sous-linux/
-- Consulté le 01-01-2022, de https://fr.linux-console.net/?p=333#gsc.tab=0
+- Linux-console.net. (n.d.). *LibreNMS - Un outil de surveillance du réseau complet pour Linux*. fr.linux-console.net. Consulté le 01-01-2023, de https://fr.linux-console.net/?p=333#gsc.tab=0
+- Parker J. (19-07-2021). *What is SNMP? Basic Tutorial on NMS, MIBs, OIDs, Traps & Agents*. pcwdld.com. Consulté le 02-01-2023, de https://www.pcwdld.com/what-is-snmp-and-tutorial#wbounce-modal
+- Hogan B. (29-09-2021). *How to install and use Docker on Ubuntu 20.04*. digitalocean.com. Consulté le 02-01-2023, de https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+- Fagnere J. (1-12-2020). NbsSystem. (*Création de sa clé GPG et utilisation avec passwordstore/enigmail/gpg-agent*. nbs-system.com. Consulté le 02-01-2022, de https://www.nbs-system.com/publications/expertise/creation-de-sa-cle-gpg-et-utilisation-avec-passwordstore-enigmail-gpg-agent/#:~:text=La%20cl%C3%A9%20GPG%20est%20une,souvent%20leur%20propre%20keyring%20GPG.
+- Tran T. and Heidi E. (16-07-2020). *Comment installer et utiliser Docker Compose sur Ubuntu 20.04*. digitalocean.com. Consulté le 02-01-2022, de https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04-fr
+- Consulté le 02-01-2023, de https://www.noction.com/blog/snmp-traps-expliques
