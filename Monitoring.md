@@ -140,6 +140,11 @@ source : https://www.pcwdld.com/what-is-snmp-and-tutorial#wbounce-modal
 </details>
 
 ### Authentification et community
+Une community SNMP est un moyen qui assure la sécurité sous SNMPv2 et qui garantit l'accès aux données d'une interface gérée.
+On distingue 3 types de community : 
+- Read-only -> accès aux données read-only
+- Read-write -> accès et modifications aux données 
+- SNMP trap -> utilisé en cas de messages SNMP Traps
 ### Les apports de SNMPv3
 L'atout de SNMPv3 par rapport aux précédentes versions réside dans l'aspect sécurité et la configuration à distance. La sécurité est désormais axée sur l'utilisateur et non plus sur la community.  
 Il existent 3 niveaux d'authentification basés sur l'authentification de l'utilisateur et le cryptage des messages : 
