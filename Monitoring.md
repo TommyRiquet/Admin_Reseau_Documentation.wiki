@@ -88,18 +88,22 @@ Docker Compose est un outil qui permet de gérer des applications multi-containe
 `sudo apt install unzip`  
 `sudo unzip master.zip`  
 - Changez à nouveau de répertoire de travail, là où se trouve docker-compose : `cd docker-master/examples/compose`
-- ⚠️ Pour une raison inconnue, le fichier peut-être différent de celui attendu ⚠️  
- Vérifiez le fichier docker-compose.yml avec la commande : `cat docker-compose.yml` 
+- ⚠️ Pour une raison inconnue, le fichier peut-être différent de celui attendu ⚠️   
 <details>
 <summary>Screenshot</summary> 
 
-La première ligne devrait ressembler à ça :  
+Vérifiez le fichier docker-compose.yml avec la commande : `cat docker-compose.yml`  
+
+La première ligne devrait ressembler à ça : 
+ 
 ![image](https://user-images.githubusercontent.com/74317937/211158062-d84a0334-4d25-44d4-89ca-5c6ba35c0c0a.png)
+
+- Si ce n'est pas le cas, modifiez le fichier à l'aide de la commande `sudo nano docker-compose.yml`
 
 </details> 
 
-- Si ce n'est pas le cas, modifiez le fichier à l'aide de la commande `sudo nano docker-compose.yml`
-- Définissez un nouveau mot de passe MySql dans .env : `sudo nano .env`  
+- Définissez un nouveau mot de passe MySql dans .env : `sudo nano .env` 
+ 
 <details>
 <summary>Screenshot</summary> 
 
@@ -109,8 +113,10 @@ La première ligne devrait ressembler à ça :
 
 - Lancez docker-compose : `docker-compose up -d`  
  
-#### On peut désormais accéder à l'application
-- Tapez l'adresse de votre machine Linux dans le navigateur avec le port 8000 
+### On peut désormais accéder à l'application
+
+- Tapez l'adresse de votre machine Linux dans le navigateur avec le port 8000
+ 
 <details>
 <summary>Screenshot</summary> 
 
@@ -118,19 +124,88 @@ La première ligne devrait ressembler à ça :
 
 </details> 
 
-- 
-![image](https://user-images.githubusercontent.com/74317937/211158589-c10dfa0a-06ad-4b0b-b823-5fd93a183953.png)
+- Créez-vous un compte
 
 <details>
 <summary>Screenshot</summary> 
+
+![image](https://user-images.githubusercontent.com/74317937/211158589-c10dfa0a-06ad-4b0b-b823-5fd93a183953.png)
+![image](https://user-images.githubusercontent.com/74317937/211158931-24d40f17-42c6-494b-9445-5fd9136a04e1.png)
+
+ 
+</details>
+
+#### Pour ajouter un périphérique à gérer  
+
 <details>
 <summary>Screenshot</summary> 
+
+- Cliquez sur l'onglet **Devices** et choisissez **Add Device**
+
+![image](https://user-images.githubusercontent.com/74317937/211158947-3df99d0f-2897-47e7-9ff4-bf123906f467.png)
+
+- Renseignez le nom ou l'adresse IP du device et cliquez sur **Add Device**
+
+![image](https://user-images.githubusercontent.com/74317937/211159057-1d3fa893-6fe1-4d92-9a0f-90f1addc05ae.png)
+![image](https://user-images.githubusercontent.com/74317937/211159070-39462802-54c5-4472-bc61-8beedf80456f.png)
+
+- Cliquez sur l'onglet **Devices**->**All Devices**->**Network** pour vérifier que le périphérique a bien été ajouté  
+
+![image](https://user-images.githubusercontent.com/74317937/211159433-ba968d8c-5c9d-4394-a06e-e134c18123cf.png)
+![image](https://user-images.githubusercontent.com/74317937/211159567-e81f5bfc-bae3-4629-8a2e-9b2c1fc878c4.png)
+
+
+</details>
+
+### Pour créer une alerte sur un périphérique géré  
+
 <details>
 <summary>Screenshot</summary> 
+
+- Cliquez sur le dernier onglet **Alerts** et choisissez **Alert Rules**
+
+![image](https://user-images.githubusercontent.com/74317937/211159913-3119b9f3-2b90-489f-a119-daec950d8991.png)
+
+- Cliquez sur le gros bouton vert  
+
+![image](https://user-images.githubusercontent.com/74317937/211159939-866553e1-1f5d-47f0-97e0-c71658a53a9e.png)
+
+- Donnez un nom à votre alerte  
+
+![image](https://user-images.githubusercontent.com/74317937/211160588-f94dc254-fd4f-4025-b128-97bd947cd017.png)
+
+- Définissez sur quoi elle porte à l'aide de la liste déroulante. Ici, l'alerte doit se déclencher quand la mémoire vive->   
+
+![image](https://user-images.githubusercontent.com/74317937/211160646-0f226021-490b-4718-a410-bd8acca9810a.png)
+
+- dépasse 60%->   
+
+![image](https://user-images.githubusercontent.com/74317937/211160799-7a2bb33d-74c0-4d7d-acca-7c761eb04eea.png)
+
+- pendant au moins une minute->  
+
+![image](https://user-images.githubusercontent.com/74317937/211160851-40f6b693-6d68-4bab-82eb-db7574bc3e3b.png)
+
+- Cliquez sur **Save Rule**
+
+![image](https://user-images.githubusercontent.com/74317937/211160971-fcfac9ce-cf7f-4016-8f74-9b5ca7d7a5a7.png)
+
+- Dans **Alert Rules**; on peut retrouver la liste de toutes les alertes avec la possibilité de les éditer  
+
+![image](https://user-images.githubusercontent.com/74317937/211161064-5391bfc9-c6fb-4b26-9481-8ec4650643a6.png)
+
+![image](https://user-images.githubusercontent.com/74317937/211161082-271ba65b-2b59-4cbc-8454-8dc86923449c.png)
+
+</details>
 <details>
-<summary>Screenshot</summary> 
+<summary>Screenshot</summary>
+</details> 
 <details>
-<summary>Screenshot</summary> 
+<summary>Screenshot</summary>
+</details>
+<details>
+<summary>Screenshot</summary>
+</details>  
 
 
  
