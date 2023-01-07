@@ -189,6 +189,9 @@ Cherchez le planificateur de tâches
 
 ![image](https://user-images.githubusercontent.com/74317937/211168523-1f6c44e3-c5f9-495c-b65f-2869d702d5c7.png)
 
+![image](https://user-images.githubusercontent.com/74317937/211168600-fba8870a-ed8d-4d3b-8276-8e23889f18e9.png)
+
+
 
 
 
