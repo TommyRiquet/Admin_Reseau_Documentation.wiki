@@ -225,27 +225,44 @@ source : https://www.pcwdld.com/what-is-snmp-and-tutorial#wbounce-modal
 </details>
 
 ### Authentification et community
-Une community SNMP est un moyen qui assure la sécurité sous SNMPv2 et qui garantit l'accès aux données d'une interface gérée.
+Une community est un nom contenu dans la requête SNMP qui peut être considéré comme mot de passe et qui assure la sécurité sous SNMPv1 et v2. Elle garantit ainsi l'accès aux données d'une interface gérée.
 On distingue 3 types de community : 
 - Read-only -> accès aux données read-only
 - Read-write -> accès et modifications aux données 
 - SNMP trap -> utilisé en cas de messages SNMP Traps  
 
+L'authentification sous SNMP v1 et V2 se fait sur seule base de la community ce qui pose problème au niveau sécurité. Aucun chiffrement des données n'est mis en place et l'authentification équivaut à un simple mot de passe transmis en clair. De plus, la plupart des périphériques utilisent le community non sécurisé **public** par facilité.
+Pour pallier ces lacunes, la version 3 a été développée.  
+
 
 ### Les apports de SNMPv3
-L'atout de SNMPv3 par rapport aux précédentes versions réside dans l'aspect sécurité et la configuration à distance. La sécurité est désormais axée sur l'utilisateur et non plus sur la community.  
-Il existent 3 niveaux d'authentification basés sur l'authentification de l'utilisateur et le cryptage des messages : 
+L'atout de SNMPv3 par rapport aux précédentes versions réside dans l'aspect sécurité et la configuration à distance. La sécurité est désormais axée sur l'utilisateur et non plus sur la community. Elle comprend l'identification des parties et la confidentialité de l'échange.   
+Elle se développe sur 2 concepts : 
+- USM (User-based Security Model)
+- VACM (View-based Access Control Model)
+
+L'**USM** est en charge : 
+- de l'authentification (au niveau de l'utilisateur) 
+- du chiffrement (garantie de la confidentialité des paquets SNMP) 
+- du timeStamp (garantie anti-rejeu)
+
+Le VACM est en charge du contrôle d'accès à la MIB. Les droits d'accès en lecture et/ou en écriture peuvent être définis spécifiquement par groupe ou par utilisateur.  
+
+Concrètement, il existent 3 niveaux d'authentification basés sur l'authentification de l'utilisateur et le cryptage des messages : 
 - NoAuthNoPriv -> pas d'authentification ni de confidentialité
 - AuthNoPriv -> authentification exigée mais aucun cryptage
-- AuthPriv -> authentification exigée et cryptage
-La version 3 est la moins implémentée des 3 versions car la configuration et l'installation sont complexifiées par les exigences de ces 2 fonctionnalités supplémentaires.   
+- AuthPriv -> authentification exigée et cryptage  
+
+La version 3 est la moins implémentée des 3 versions car la configuration et l'installation sont complexifiées par les exigences de ces 2 fonctionnalités supplémentaires. 
+  
 ### SNMP Traps
 Les traps SNMP sont les alertes qui nécessitent d'être reportées au NMS sans attendre une interrogation de celui-ci.  
 Il y a 2 méthodes d'envoi des trap SNMP : 
 1. Les traps SNMP ont un OID unique, ce qui permet au NMS de les distinguer et les agents stockent leur signification dans des traps MIBs prévues à cet effet.
 2. Les données d'alerte sont déjà dans les traps SNMP qui ont alors le même OID et le NMS doit traiter les informations contenues à l'intérieur.  
-Les traps SNMP sont essentiels pour surveiller le réseau et émettre des alertes en fonction d'évènements prédéfinis tels que la perte de paquets excessives, une latence exagérée, une panne, une PBR (Policy-Based Routing) déficiente ...
+Les traps SNMP sont essentiels pour surveiller le réseau et émettre des alertes en fonction d'évènements prédéfinis tels que la perte de paquets excessives, une latence exagérée, une panne, une PBR (Policy-Based Routing) déficiente ...  
 
+Contrairement aux requêtes SNMP qui elles sont envoyées sur le port 161, les traps SNMP sont envoyés sur le port 162.
 
 ## Sources : 
 - Wipipedia. (n.d.). *Simple Network Management Protocole*. Consulté le 29-12-2022, de https://fr.wikipedia.org/wiki/Simple_Network_Management_Protocol
