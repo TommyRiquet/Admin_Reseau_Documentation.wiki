@@ -167,3 +167,6 @@ Foreach($user in $users) {
 
 
 ## Automatisation
+
+Le script 1 de création de nouveaux utilisateurs doit être automatisé pour se lancer toutes les heures. Il doit récupérer le fichier à un endroit défini et créer les utilisateurs qui s'y trouvent.
+
