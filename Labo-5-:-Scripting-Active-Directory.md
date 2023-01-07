@@ -73,7 +73,7 @@ Le script 1 de création de nouveaux utilisateurs doit être automatisé pour se
 ![image](https://user-images.githubusercontent.com/74317937/211169619-163b5bcb-6dbd-4c2e-8d70-f62b751a2bf1.png)
  
 - Précisez le chemin vers votre script.   
-⚠️ Le chemin du programme doit être celui de powershell puisque le script est lancé à partir de là et dans les arguments, il faut mettre le chemin absolu du script en question ⚠️   
+⚠️ Le chemin du programme doit être celui de powershell puisque le script est lancé à partir de là et dans **Ajouter des arguments**, complétez avec le chemin absolu du script en question ⚠️   
 Cliquez sur **Ok**   
 
 ![image](https://user-images.githubusercontent.com/74317937/211170927-d22af5a1-2cc2-40a3-96c5-687396de384f.png)
