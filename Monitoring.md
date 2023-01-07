@@ -88,6 +88,17 @@ Docker Compose est un outil qui permet de gérer des applications multi-containe
 `sudo apt install unzip`  
 `sudo unzip master.zip`  
 - Changez à nouveau de répertoire de travail, là où se trouve docker-compose : `cd docker-master/examples/compose`
+- ⚠️ Pour une raison inconnue, le fichier peut-être différent de celui attendu ⚠️  
+ Vérifiez le fichier docker-compose.yml avec la commande : `cat docker-compose.yml` 
+<details>
+<summary>Screenshot</summary> 
+
+La première ligne devrait ressembler à ça :  
+![image](https://user-images.githubusercontent.com/74317937/211158062-d84a0334-4d25-44d4-89ca-5c6ba35c0c0a.png)
+
+</details> 
+
+- Si ce n'est pas le cas, modifiez le fichier à l'aide de la commande `sudo nano docker-compose.yml`
 - Définissez un nouveau mot de passe MySql dans .env : `sudo nano .env`  
 <details>
 <summary>Screenshot</summary> 
@@ -98,6 +109,9 @@ Docker Compose est un outil qui permet de gérer des applications multi-containe
 
 - Lancez docker-compose : `docker-compose up -d`  
  
+- Tapez l'adresse de votre machine Linux dans la barre de recherche
+![image](https://user-images.githubusercontent.com/74317937/211158553-9d8cccd3-1102-449b-92f1-2c70d1ec2a2c.png)
+
 
 
 
