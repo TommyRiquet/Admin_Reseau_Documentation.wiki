@@ -5,7 +5,7 @@
 
 ### Script 1 : Création des comptes utilisateurs
 Ce script est utilisé pour gérer la création de comptes utilisateurs dans un fichier CSV.  
-Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur, prénom, nom de famille et le mot de passe.  
+Le fichier CSV est structuré de la manière suivante ; prénom, nom de famille
 
 [Script 1](https://github.com/TommyRiquet/Admin_Reseau_Documentation/blob/main/addUsers.ps1)
 
@@ -17,15 +17,14 @@ Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur.
 
 
 ### Script 3 : Déblocage d'un compte utilisateur
-Ce script est utilisé pour gérer le déblocage de comptes utilisateurs dans un fichier CSV.  
-Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur.  
+Ce script est utilisé pour gérer le déblocage d'un compte utilisateur  
 
 [Script 3](https://github.com/TommyRiquet/Admin_Reseau_Documentation/blob/main/unlockUser.ps1)
 
 
 ### Script 4 : Modification des infos de comptes utilisateurs
 Ce script est utilisé pour gérer la modification de comptes utilisateurs dans un fichier CSV.  
-Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur, prénom, nom de famille et le mot de passe.  
+Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur, nouveau prénom, nouveau nom de famille et nouveau nom d'utilisateur.  
 
 [Script 4](https://github.com/TommyRiquet/Admin_Reseau_Documentation/blob/main/editUsers.ps1)
 
