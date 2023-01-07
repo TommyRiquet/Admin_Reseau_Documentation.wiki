@@ -37,6 +37,9 @@ Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script
 
 Le script 1 de création de nouveaux utilisateurs doit être automatisé pour se lancer toutes les heures. Il doit récupérer le fichier à un endroit défini et créer les utilisateurs qui s'y trouvent.
 
+<details>
+<summary>screenshots</summary>
+
 - Ouvrez le planificateur de tâches  
 
 ![image](https://user-images.githubusercontent.com/74317937/211167858-42807702-829d-45fc-8df7-3ab6a05d32fb.png)
@@ -89,7 +92,7 @@ Le script 1 de création de nouveaux utilisateurs doit être automatisé pour se
 
 ![image](https://user-images.githubusercontent.com/74317937/211168600-fba8870a-ed8d-4d3b-8276-8e23889f18e9.png)
 
-
+</details>
 
 
 
