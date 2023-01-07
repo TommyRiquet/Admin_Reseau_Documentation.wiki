@@ -6,14 +6,12 @@
 ### Script 1 : Création des comptes utilisateurs
 Ce script est utilisé pour gérer la création de comptes utilisateurs dans un fichier CSV.  
 Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur, prénom, nom de famille et le mot de passe.  
-Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script>.ps1 <Chemin-vers-le-csv>.csv```
 
 [Script 1](https://github.com/TommyRiquet/Admin_Reseau_Documentation/blob/main/addUsers.ps1)
 
 ### Script 2 : Désactivation des comptes utilisateurs
 Ce script est utilisé pour gérer la désactivation de comptes utilisateurs dans un fichier CSV.  
 Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur.  
-Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script>.ps1 <Chemin-vers-le-csv>.csv```
 
 [Script 2](https://github.com/TommyRiquet/Admin_Reseau_Documentation/blob/main/disableUsers.ps1)
 
@@ -21,7 +19,6 @@ Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script
 ### Script 3 : Déblocage d'un compte utilisateur
 Ce script est utilisé pour gérer le déblocage de comptes utilisateurs dans un fichier CSV.  
 Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur.  
-Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script>.ps1 <Username-à-débloquer>```
 
 [Script 3](https://github.com/TommyRiquet/Admin_Reseau_Documentation/blob/main/unlockUser.ps1)
 
@@ -29,7 +26,6 @@ Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script
 ### Script 4 : Modification des infos de comptes utilisateurs
 Ce script est utilisé pour gérer la modification de comptes utilisateurs dans un fichier CSV.  
 Le fichier CSV est structuré de la manière suivante ; nom d'utilisateur, prénom, nom de famille et le mot de passe.  
-Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script>.ps1 <Chemin-vers-le-csv>.csv```
 
 [Script 4](https://github.com/TommyRiquet/Admin_Reseau_Documentation/blob/main/editUsers.ps1)
 
