@@ -73,7 +73,11 @@ Le script 1 de création de nouveaux utilisateurs doit être automatisé pour se
 
 ![image](https://user-images.githubusercontent.com/74317937/211168463-eb8ba255-7633-4985-b2ec-c417054e2360.png)
 
-- Si vous avez d'autres conditions ou paramètres qui pourraient influer sur le comportement de la tâche, cliquez sur les onglets correspondant sinon cliquez sur **OK**  
+- Dans l'onglet **Paramètres**, décochez **Arrêter la tâche si elle s'exécute plus : ** 
+
+![image](https://user-images.githubusercontent.com/74317937/211170312-6aface00-c59f-4914-920b-4f401acf5a96.png)
+
+- Si vous n'avez pas d'autres conditions ou paramètres à préciser qui pourraient influer sur le comportement de la tâche, cliquez sur **OK**
 
 ![image](https://user-images.githubusercontent.com/74317937/211168504-c803ef37-fb54-4dd4-b038-cdcd380802cf.png)
 
