@@ -88,7 +88,7 @@ Docker Compose est un outil qui permet de gérer des applications multi-containe
 `sudo apt install unzip`  
 `sudo unzip master.zip`  
 - Changez à nouveau de répertoire de travail, là où se trouve docker-compose : `cd docker-master/examples/compose`
-   - ⚠️ Pour une raison qui nous est inconnue (3 jours 😒...), le fichier peut-être différent de celui attendu ⚠️ 
+   - ⚠️ Pour une raison qui nous est inconnue (...3 jours 😒...), le fichier peut-être différent de celui attendu ⚠️ 
   
       <details>
       <summary>Screenshot</summary> 
