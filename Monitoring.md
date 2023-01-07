@@ -155,8 +155,17 @@ Docker Compose est un outil qui permet de gérer des applications multi-containe
 ![image](https://user-images.githubusercontent.com/74317937/211159433-ba968d8c-5c9d-4394-a06e-e134c18123cf.png)
 ![image](https://user-images.githubusercontent.com/74317937/211159567-e81f5bfc-bae3-4629-8a2e-9b2c1fc878c4.png)
 
+- Cliquez sur **View Device** dans les actions à droite pour obtenir une vue d'ensemble du périphérique
+
+![image](https://user-images.githubusercontent.com/74317937/211162109-87ae10a4-08e0-4299-a7f5-982acdd37eb6.png)
+
+![image](https://user-images.githubusercontent.com/74317937/211161907-50f70ab0-d22c-423b-a9ca-900e3d12f0f9.png)
 
 </details>
+
+
+
+
 
 ### Pour créer une alerte sur un périphérique géré  
 
@@ -198,38 +207,6 @@ Docker Compose est un outil qui permet de gérer des applications multi-containe
 ![image](https://user-images.githubusercontent.com/74317937/211161082-271ba65b-2b59-4cbc-8454-8dc86923449c.png)
 
 </details>
-<details>
-<summary>Screenshot</summary>
-</details> 
-<details>
-<summary>Screenshot</summary>
-</details>
-<details>
-<summary>Screenshot</summary>
-</details>  
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## Approfondissement
 ### OID et MIB
@@ -252,7 +229,9 @@ Une community SNMP est un moyen qui assure la sécurité sous SNMPv2 et qui gara
 On distingue 3 types de community : 
 - Read-only -> accès aux données read-only
 - Read-write -> accès et modifications aux données 
-- SNMP trap -> utilisé en cas de messages SNMP Traps
+- SNMP trap -> utilisé en cas de messages SNMP Traps  
+
+
 ### Les apports de SNMPv3
 L'atout de SNMPv3 par rapport aux précédentes versions réside dans l'aspect sécurité et la configuration à distance. La sécurité est désormais axée sur l'utilisateur et non plus sur la community.  
 Il existent 3 niveaux d'authentification basés sur l'authentification de l'utilisateur et le cryptage des messages : 
