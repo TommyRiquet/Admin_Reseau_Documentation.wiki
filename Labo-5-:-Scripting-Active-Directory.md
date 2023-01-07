@@ -37,24 +37,51 @@ Pour exécuter le script manuellement :  ``` powershell ./<Chemin-vers-le-script
 
 Le script 1 de création de nouveaux utilisateurs doit être automatisé pour se lancer toutes les heures. Il doit récupérer le fichier à un endroit défini et créer les utilisateurs qui s'y trouvent.
 
-Cherchez le planificateur de tâches
+- Ouvrez le planificateur de tâches  
+
 ![image](https://user-images.githubusercontent.com/74317937/211167858-42807702-829d-45fc-8df7-3ab6a05d32fb.png)
-![image](https://user-images.githubusercontent.com/74317937/211168266-6e6f6882-0bb3-4afb-8c2c-6e0102aa6239.png)
-![image](https://user-images.githubusercontent.com/74317937/211168494-d51d028f-b450-4828-8192-a0756eb58cf4.png)
+
+- Dans l'onglet **Actions** à droite, choisissez **Créez une tâche**  
+
+![image](https://user-images.githubusercontent.com/74317937/211168266-6e6f6882-0bb3-4afb-8c2c-6e0102aa6239.png) 
+
+- Dans l'onglet **Général**, donnez un nom à votre tâche, éventuellement une description et cochez **Exécuter même si l'utilisateur n'est pas connecté**
 
 ![image](https://user-images.githubusercontent.com/74317937/211168488-1a5735e8-ce4c-4f3f-934e-f9809271a9ac.png)
 
-![image](https://user-images.githubusercontent.com/74317937/211168476-02abb5fa-0698-45b8-9f9c-abb52243a962.png)
+- Dans l'onglet **Déclencheurs**, cliquez sur **Nouveau**  
+
+![image](https://user-images.githubusercontent.com/74317937/211169319-a742a1c0-e2df-475d-aa12-fce0220116cd.png)
+
+- Choisissez les paramètres qui caractériseront votre tâche  
+
+![image](https://user-images.githubusercontent.com/74317937/211169384-a684e846-1857-45f7-84d2-d102de4e7be2.png)
+
+- Et cliquez sur **OK**   
 
 ![image](https://user-images.githubusercontent.com/74317937/211168471-c520cbe6-9654-4b4b-b347-68b472007e04.png)
 
+- Dans l'onglet **Nouvelle Action**, cliquez sur **Nouveau**  
+
 ![image](https://user-images.githubusercontent.com/74317937/211168467-dc1067b4-83fc-416b-9301-467c0f2780c4.png)
+
+- Spécifiez l'action à exécuter   
+
+![image](https://user-images.githubusercontent.com/74317937/211169619-163b5bcb-6dbd-4c2e-8d70-f62b751a2bf1.png)
+ 
+- Précisez le chemin vers votre script et cliquez sur **Ok**   
 
 ![image](https://user-images.githubusercontent.com/74317937/211168463-eb8ba255-7633-4985-b2ec-c417054e2360.png)
 
+- Si vous avez d'autres conditions ou paramètres qui pourraient influer sur le comportement de la tâche, cliquez sur les onglets correspondant sinon cliquez sur **OK**  
+
 ![image](https://user-images.githubusercontent.com/74317937/211168504-c803ef37-fb54-4dd4-b038-cdcd380802cf.png)
 
+- Entrez votre identifiant d'administrateur et votre mot de passe
+
 ![image](https://user-images.githubusercontent.com/74317937/211168523-1f6c44e3-c5f9-495c-b65f-2869d702d5c7.png)
+
+- Dans le résumé du Planificateur de tâches, on peut vérifier que la tâche est bien encodées et active  
 
 ![image](https://user-images.githubusercontent.com/74317937/211168600-fba8870a-ed8d-4d3b-8276-8e23889f18e9.png)
 
