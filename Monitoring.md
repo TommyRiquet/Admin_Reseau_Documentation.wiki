@@ -109,10 +109,28 @@ La première ligne devrait ressembler à ça :
 
 - Lancez docker-compose : `docker-compose up -d`  
  
-- Tapez l'adresse de votre machine Linux dans la barre de recherche
-![image](https://user-images.githubusercontent.com/74317937/211158553-9d8cccd3-1102-449b-92f1-2c70d1ec2a2c.png)
+#### On peut désormais accéder à l'application
+- Tapez l'adresse de votre machine Linux dans le navigateur avec le port 8000 
+<details>
+<summary>Screenshot</summary> 
 
+![image](https://user-images.githubusercontent.com/74317937/211158722-66fd51a8-288e-47c5-8a95-bed79920d413.png)
 
+</details> 
+
+- 
+![image](https://user-images.githubusercontent.com/74317937/211158589-c10dfa0a-06ad-4b0b-b823-5fd93a183953.png)
+
+<details>
+<summary>Screenshot</summary> 
+<details>
+<summary>Screenshot</summary> 
+<details>
+<summary>Screenshot</summary> 
+<details>
+<summary>Screenshot</summary> 
+<details>
+<summary>Screenshot</summary> 
 
 
  
