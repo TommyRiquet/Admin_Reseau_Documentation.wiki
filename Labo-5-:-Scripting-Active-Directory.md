@@ -53,11 +53,11 @@ Le script 1 de création de nouveaux utilisateurs doit être automatisé pour se
 
 - Choisissez les paramètres qui caractériseront votre tâche  
 
-![image](https://user-images.githubusercontent.com/74317937/211169384-a684e846-1857-45f7-84d2-d102de4e7be2.png)
+![image](https://user-images.githubusercontent.com/74317937/211202422-57faa196-d431-4e25-9683-0f75cfc3d5a8.png)
 
 - Et cliquez sur **OK**   
 
-![image](https://user-images.githubusercontent.com/74317937/211168471-c520cbe6-9654-4b4b-b347-68b472007e04.png)
+![image](https://user-images.githubusercontent.com/74317937/211202439-7ad2bb1d-2e83-42ae-bc38-0d1db97849de.png)
 
 - Dans l'onglet **Nouvelle Action**, cliquez sur **Nouveau**  
 
