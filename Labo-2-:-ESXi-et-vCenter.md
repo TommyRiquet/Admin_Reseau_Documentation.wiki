@@ -45,3 +45,4 @@ https://www.diskinternals.com/vmfs-recovery/vmware-template-vs-clone/
 https://docs.vmware.com/en/VMware-vSphere/6.0/com.vmware.vsphere.hostclient.doc/GUID-F40130B0-0194-4A41-91FA-1A967721924B.html
 https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster.
 https://docs.vmware.com/fr/VMware-vSphere/7.0/com.vmware.vsphere.avail.doc/GUID-1D8B1384-59A4-41E2-AF05-697FC06D9EF9.html#:~:text=L'utilisation%20de%20vSphere%20HA,virtuelles%20sur%20d'autres%20h%C3%B4tes.
+https://docs.vmware.com/fr/VMware-vSphere/7.0/com.vmware.vsphere.avail.doc/GUID-33A65FF7-DA22-4DC5-8B18-5A7F97CCA536.html
