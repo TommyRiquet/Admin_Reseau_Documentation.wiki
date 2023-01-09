@@ -111,7 +111,7 @@ https://vcenter.ephec-ti.lab
 
       </details>
 
-   ⚠️ **REMARQUE** ⚠️  Les disques n'ont pas été repris dans l'onglet **Device** après la procédure **Dynamic Dicovery**. Nous sommes donc passé par 
+   ⚠️ **REMARQUE** ⚠️  Les disques n'ont pas été repris dans l'onglet **Device** après la procédure **Dynamic Dicovery**. Nous sommes donc passés par 
    la méthode **Static Discovery**
       <details>
       <summary>Screenshots</summary>
