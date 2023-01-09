@@ -59,7 +59,7 @@ Le script 1 de création de nouveaux utilisateurs doit être automatisé pour se
 
 ![image](https://user-images.githubusercontent.com/74317937/211202439-7ad2bb1d-2e83-42ae-bc38-0d1db97849de.png)
 
-- Dans l'onglet **Nouvelle Action**, cliquez sur **Nouveau**  
+- Dans l'onglet **Actions**, cliquez sur **Nouveau**  
 
 ![image](https://user-images.githubusercontent.com/74317937/211168467-dc1067b4-83fc-416b-9301-467c0f2780c4.png)
 
