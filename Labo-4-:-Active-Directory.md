@@ -33,7 +33,7 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 
 </details>
 
-- Ensuite, retournez sur la VM dans vCenter, cliquez sur Actions et modifiez les paramètres en déplaçant l'adaptateur réseau vers le port group EsxStudents (il se retrouve en mode trunk)
+- Ensuite, retournez sur la VM dans vCenter, cliquez sur Actions et modifiez les paramètres en déplaçant l'adaptateur réseau vers le port group EsxStudents (il se retrouve en mode trunk)  
 
 <details>
 <summary>Screenshot</summary>
@@ -43,7 +43,7 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 
 </details>
 
-- Allez sur l'adresse IP de l'ESXi et dans "**mise en réseau**"
+- Allez sur l'adresse IP de l'ESXi et dans "**mise en réseau**"  
 
 <details>
 <summary>Screenshot</summary>
@@ -52,7 +52,7 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 
 </details>
 
-- Cliquer sur VM Network pour préciser le Vlan 103 et ensuite acceptez les 3 paramètres dans sécurité
+- Cliquer sur VM Network pour préciser le Vlan 103 et ensuite acceptez les 3 paramètres dans sécurité  
 
 <details>
 <summary>Screenshot</summary>
@@ -62,31 +62,35 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 </details>
 
 ## 2. Installation d'un Domain Controller sur Windows Server
-#### Création d'une machine virtuelle, commu vu [ici](https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi#mise-en-place-des-vms) précédemment et qui aura le rôle du serveur Windows. 
-- On lui attribue 2 coeurs, 2GO de RAM, 60GO de disque et on choisit l'ISO Windows disponible dans le datastore.
-- Afin de bénéficier d'une interface graphique, on choisit la version standard avec l'option "Desktop Experience".
+#### Création d'une machine virtuelle, commu vu [ici](https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi#mise-en-place-des-vms) précédemment et qui aura le rôle du serveur Windows.  
+- On lui attribue 2 coeurs, 2GO de RAM, 60GO de disque et on choisit l'ISO Windows disponible dans le datastore.  
+- Afin de bénéficier d'une interface graphique, on choisit la version standard avec l'option "Desktop Experience".  
 #### Quand le système est installé : 
-- Installation des VMWare Tools
+- Installation des VMWare Tools  
 
 <details>
 <summary>Screenshot</summary>
 
-- Cliquez sur installation de VMWareTools
+- Cliquez sur installation de VMWareTools  
+
 ![image](https://user-images.githubusercontent.com/74317937/207304380-c1f05d69-754a-4ce0-841a-72ff3b213474.png)
-- Allez dans le gestionnaire de fichier et cliquez
+- Allez dans le gestionnaire de fichier et cliquez  
+
 ![image](https://user-images.githubusercontent.com/74317937/207304071-9ded471a-e111-4d01-bd0f-30964150a31d.png)
 ![image](https://user-images.githubusercontent.com/74317937/207304140-90cbf7f2-1a8f-4ac0-a9ee-b885d8989659.png)
-- CLiquez sur suivant, suivant, installez
-![image](https://user-images.githubusercontent.com/74317937/207304151-bae5715b-7d8f-4465-af5c-c1cc1753fea4.png)
-- Cliquez sur terminer
-![image](https://user-images.githubusercontent.com/74317937/207304667-d1af34db-c63d-4b16-a456-680a4a259381.png)
-- Redémarrez
-![image](https://user-images.githubusercontent.com/74317937/207304739-858a72d0-a89f-4281-95fe-906b5f9bbeea.png)
+- CLiquez sur suivant, suivant, installez  
 
+![image](https://user-images.githubusercontent.com/74317937/207304151-bae5715b-7d8f-4465-af5c-c1cc1753fea4.png)
+- Cliquez sur terminer  
+
+![image](https://user-images.githubusercontent.com/74317937/207304667-d1af34db-c63d-4b16-a456-680a4a259381.png)
+- Redémarrez  
+
+![image](https://user-images.githubusercontent.com/74317937/207304739-858a72d0-a89f-4281-95fe-906b5f9bbeea.png)
 
 </details>
 
-- Changer le nom du serveur -> DC-2.2
+- Changer le nom du serveur -> DC-2.2  
 
  <details>
 <summary>Screenshot</summary>
@@ -132,7 +136,7 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 ![Capture d’écran_8](https://user-images.githubusercontent.com/74317937/206013217-839e2614-be01-4e6c-abec-f9623547e165.png)
 ![Capture d’écran_roles](https://user-images.githubusercontent.com/74317937/206013677-9b25d576-573a-476c-8c4a-a03429b91fdc.png)
 ![Capture d’écran 2022-11-29 140650](https://user-images.githubusercontent.com/74317937/206014095-401de144-bbd7-464f-abd1-571bbe47c738.png)
-- Pour les fonctionnalités, on prend celles sélectionnées par défaut
+- Pour les fonctionnalités, on prend celles sélectionnées par défaut  
 
 ![Capture d’écran 2022-11-29 140848](https://user-images.githubusercontent.com/74317937/206014702-b68b2c52-78db-4117-a501-76811f59e245.png)
 - En ce qui concerne les onglets suivants, serveur DHCP, serveur DNS et AD DS, on clique sur suivant  
@@ -143,7 +147,7 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 - Cliquez sur "Installer" dans l'onglet "Confirmation"  
 
 ![Capture d’écran 2022-11-29 141205](https://user-images.githubusercontent.com/74317937/206016666-d374a000-101f-45b1-a5f6-88a9f7006206.png)
-- Fermez l'assistant
+- Fermez l'assistant  
 
 ![Capture d’écran 2022-11-29 141726](https://user-images.githubusercontent.com/74317937/206017178-fade6d30-be36-4c32-8e08-a37a0432c963.png)
 
@@ -156,29 +160,32 @@ Tout d'abord, nous devons apporter quelques modifications à notre infrastructur
 
 ![Capture d’écran 2022-11-29 142817](https://user-images.githubusercontent.com/74317937/206018006-d353d7b8-c34c-4731-b7d9-82707e00cd50.png)
 - Création d'un nouveau domaine dans une nouvelle forêt (Aucune forêt n'existe à ce stade).  
-On précise le FQDN du nouveau domaine c'est-à-dire son nom DNS
+On précise le FQDN du nouveau domaine c'est-à-dire son nom DNS  
 
 ![Capture d’écran 2022-11-29 143140](https://user-images.githubusercontent.com/74317937/206019329-69db472b-e43d-4de4-816e-10c0605eb394.png)
 
-- Choix du niveau fonctionnel du serveur (question de compatibilité), spécification des fonctionnalités du contrôleur de domaine (en cas d'une nouvelle forêt, activation obligatoire du serveur DNS et du Catalogue Global CG) et choix d'un mot de passe pour l'Active Directory Restore Mode (restauration en cas de problème)
+- Choix du niveau fonctionnel du serveur (question de compatibilité), spécification des fonctionnalités du contrôleur de domaine (en cas d'une nouvelle forêt, activation obligatoire du serveur DNS et du Catalogue Global CG) et choix d'un mot de passe pour l'Active Directory Restore Mode (restauration en cas de problème)  
 
 ![Capture d’écran 2022-11-29 143310](https://user-images.githubusercontent.com/74317937/206023032-c13896bf-6b6b-4643-a28e-076a171173d2.png)
 
-- Vérification de la configuration DNS. Un avertissement apparaît, c'est normal, cliquez sur suivant
+- Vérification de la configuration DNS. Un avertissement apparaît, c'est normal, cliquez sur suivant  
 
 ![Capture d’écran 2022-11-29 143421](https://user-images.githubusercontent.com/74317937/206024165-0a362cbe-9125-44ae-afb2-fca6ec056436.png)
 
-- Spécification du nom NetBIOS pour des raisons de compatibilité, il n'y a pas de raison de le changer
+- Spécification du nom NetBIOS pour des raisons de compatibilité, il n'y a pas de raison de le changer  
 
 ![Capture d’écran 2022-11-29 143503](https://user-images.githubusercontent.com/74317937/206024761-aca4a326-e0a1-407e-a87f-866cdf2559f4.png)
-- Choix de l'emplacement des dossiers système utilisés par l'Active Directory, on laisse par défaut
+
+- Choix de l'emplacement des dossiers système utilisés par l'Active Directory, on laisse par défaut  
 
 ![Capture d’écran 2022-11-29 143639](https://user-images.githubusercontent.com/74317937/206025539-c669fe4f-0f54-420a-9eb8-d6f9d1b8a123.png)
-- Vérification des options et de la configuration, cliquez sur installer
+
+- Vérification des options et de la configuration, cliquez sur installer  
 
 ![Capture d’écran 2022-11-29 143715](https://user-images.githubusercontent.com/74317937/206026576-c440a0c4-d46a-43ab-b30e-c587c0e639f4.png)
 ![Capture d’écran 2022-11-29 143802](https://user-images.githubusercontent.com/74317937/206026608-8fff500f-9bda-4e76-9baa-485d827ad048.png)
-- Redémarrage du serveur
+
+- Redémarrage du serveur  
 
 ![Capture d’écran 2022-11-29 143950](https://user-images.githubusercontent.com/74317937/206026857-9f75dbbe-2b68-4aa7-802a-1f2954e2a8b8.png)
 
@@ -197,8 +204,8 @@ On précise le FQDN du nouveau domaine c'est-à-dire son nom DNS
 ## 3. Gestion de l'AD avec la console ADUC
 La console ADUC (Active Directory Users and Computers) permet la gestion des objets utilisateurs et ordinateurs, des groupes d'utilisateurs et ordinateurs et l'organisation en OU (Organizational Unit) des objets.  
 
-- Gestion des objets de l'Active Directory depuis le menu Tools dans le Server Manager. 
-Ouvrez la fenêtre **"Active Directory Users and Computers"**
+- Gestion des objets de l'Active Directory depuis le menu Tools dans le Server Manager.  
+Ouvrez la fenêtre **"Active Directory Users and Computers"**  
 
 <details>
 <summary>Screenshot</summary>
@@ -211,22 +218,24 @@ Ouvrez la fenêtre **"Active Directory Users and Computers"**
 - Création des **OU**  
 La structure des OU est à gauche (S) et leur contenu à droite (C).    
 Les OU Users, Computers et Groups dans la structure à gauche sont créés par défaut. Recréez une OU à l'intérieur de chacune de ces OU.   
-Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le contenu à droite 
+Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le contenu à droite  
 
 <details>
 <summary>Screenshot</summary>
 
 ![InkedOU](https://user-images.githubusercontent.com/74317937/206035951-14dc37af-c801-401d-83b8-6e0ef5e39299.jpg)
+
 - Création d'une nouvelle OU **Utilisateurs**  
 
 ![image](https://user-images.githubusercontent.com/74317937/206038768-a091a521-e6a3-4060-ba45-722c04b7255e.png)
-- Création d'une nouvelle OU **Groupes** et une nouvelle OU **Ordinateurs**
+
+- Création d'une nouvelle OU **Groupes** et une nouvelle OU **Ordinateurs**  
 
 ![image](https://user-images.githubusercontent.com/74317937/206038343-2f41ede3-da78-408b-9fc4-32e7694f48a2.png)
 
 </details>
 
-- Création d'un nouvel utilisateur (appelons-le Kevin) dans l'OU Utilisateurs fraîchement créée
+- Création d'un nouvel utilisateur (appelons-le Kevin) dans l'OU Utilisateurs fraîchement créée  
 
 <details>
 <summary>Screenshot</summary>
@@ -236,7 +245,7 @@ Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le cont
 
 </details>
 
-- Création d'un groupe "étudiants" dans l'OU Groupes 
+- Création d'un groupe "étudiants" dans l'OU Groupes  
 
 <details>
 <summary>Screenshot</summary>
@@ -246,18 +255,20 @@ Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le cont
 
 </details>
 
-- Ajout de l'utilisateur "Kevin" dans le groupe "étudiants"
+- Ajout de l'utilisateur "Kevin" dans le groupe "étudiants"  
 
 <details>
 <summary>Screenshot</summary>
 
-- Double-cliquez sur **"étudiants"** et choisissez l'onglet **"membres"** dans les onglets 
+- Double-cliquez sur **"étudiants"** et choisissez l'onglet **"membres"** dans les onglets  
 
 ![image](https://user-images.githubusercontent.com/74317937/206926187-bbe436a7-a438-4145-9b45-bb8593c76d3c.png)
-- Cliquez sur **ajouter** pour ajouter un objet dans le groupe "étudiants"
+
+- Cliquez sur **ajouter** pour ajouter un objet dans le groupe "étudiants"  
 
 ![image](https://user-images.githubusercontent.com/74317937/206926210-f808bd73-fee9-4a6e-8985-f4deac5d96a5.png)
-- Ajoutez l'objet Utilisateur "Kevin" et **appliquez**
+
+- Ajoutez l'objet Utilisateur "Kevin" et **appliquez**  
 
 ![image](https://user-images.githubusercontent.com/74317937/206926299-cf3c8fd9-8cf1-4afc-8739-a8d054eb0e26.png)
 ![image](https://user-images.githubusercontent.com/74317937/206926302-023a415d-f423-4343-b3f2-eb13068518cd.png)
@@ -267,50 +278,60 @@ Pour créer une OU, sélectionnez l'OU par défaut et cliquez droit dans le cont
 ## Ajout d'un objet ordinateur dans l'Active Directory  
 Pour ce faire, on ne passe pas par l'ADUC comme fait précédemment pour l'objet groupe "étudiant" ou l'objet utilisateur "Kevin"
 - Création d'une VM comme vu précédemment [ici](https://github.com/TommyRiquet/Admin_Reseau_Documentation/wiki/D%C3%A9couverte-ESXi#mise-en-place-des-vms) qui sera notre poste client (VM Windows)
-- Pour joindre un ordinateur à un domaine, on retourne dans l'applet du server manager, là où l'on peut changer le nom de l'ordinateur.
+- Pour joindre un ordinateur à un domaine, on retourne dans l'applet du server manager, là où l'on peut changer le nom de l'ordinateur.  
  
 <details>
 <summary>Screenshot</summary>
 
-- On en profite pour configurer l'adressage du poste client dans le même subnet que l'AD et lui configurer le serveur AD comme serveur DNS en cliquant sur l'adresse de l'ethernet0
-- Cliquer sur **Local Server**
+- On en profite pour configurer l'adressage du poste client dans le même subnet que l'AD et lui configurer le serveur AD comme serveur DNS en cliquant sur l'adresse de l'ethernet0  
+- Cliquer sur **Local Server**  
 
 ![image](https://user-images.githubusercontent.com/74317937/207437561-cf75f6c7-46a4-457a-83cd-5f620261495a.png)
-- Cliquez droit sur **ethernet0** et choisissez **Properties**
+
+- Cliquez droit sur **ethernet0** et choisissez **Properties**  
 
 ![image](https://user-images.githubusercontent.com/74317937/207437993-09893c7f-8eb5-4172-8627-d0171f320dfd.png)
-- Choisissez **Internet Protocol Version 4 (TCP/ipv4)**, cliquez sur **Properties** et complétez les champs comme indiqué
+
+- Choisissez **Internet Protocol Version 4 (TCP/ipv4)**, cliquez sur **Properties** et complétez les champs comme indiqué  
 
 ![image](https://user-images.githubusercontent.com/74317937/207446176-d3bcf0fc-51d3-4479-ac3d-d108f03a1ae2.png)
 ![image](https://user-images.githubusercontent.com/74317937/207438781-50b45f3b-d201-45fd-ac29-f14706ade6aa.png)
-- Revenez à la première fenêtre et cliquez sur **Computer Name**
+
+- Revenez à la première fenêtre et cliquez sur **Computer Name**  
 
 ![image](https://user-images.githubusercontent.com/74317937/207443374-820c5f78-861b-4a3b-95c5-a4f2cf0f9008.png)
-- Cliquez sur **Change...**
+
+- Cliquez sur **Change...**  
 
 ![image](https://user-images.githubusercontent.com/74317937/207444561-67469a0d-5aa6-48e0-9a45-c4df374293ed.png)
-- Et compléter le **Domain** avec le FQDN du domaine
+
+- Et compléter le **Domain** avec le FQDN du domaine  
 
 ![image](https://user-images.githubusercontent.com/74317937/207444508-1ab93f3a-e692-49c3-844a-b253dc34405c.png)
-- Complétez le nom et le mot de passe d'un utilisateur créé dans l'OU **utilisateurs** et considéré comme l'administrateur. Ce dernier est administrateur sur toutes les machines ajoutées au domaine
+
+- Complétez le nom et le mot de passe d'un utilisateur créé dans l'OU **utilisateurs** et considéré comme l'administrateur. Ce dernier est administrateur sur toutes les machines ajoutées au domaine  
 
 ![image](https://user-images.githubusercontent.com/74317937/207333731-0e0c014c-1550-415e-8835-700923486639.png)
-- Cliquez **OK** sur le petit message de bienvenue
+
+- Cliquez **OK** sur le petit message de bienvenue  
 
 ![image](https://user-images.githubusercontent.com/74317937/207340567-88a68bc2-f44c-40df-bbd1-95cf00ca6438.png)
-- Acceptez de redémarrer pour appliquer les changements et cliquez sur **Restart now**
+
+- Acceptez de redémarrer pour appliquer les changements et cliquez sur **Restart now**  
 
 ![image](https://user-images.githubusercontent.com/74317937/207340839-471714e9-ff8a-4c94-a42e-441e4e0e8df6.png)
 ![image](https://user-images.githubusercontent.com/74317937/207341132-68c359ab-ae7e-4a08-8f7d-5661f3b1d14a.png)
 
-- Retournez dans la console ADUC de l'AD. L'objet ordinateur a été créé par défaut dans le conteneur **Computers** de l'AD, on va le déplacer dans l'OU **ordinateurs** créé plus tôt.
+- Retournez dans la console ADUC de l'AD. L'objet ordinateur a été créé par défaut dans le conteneur **Computers** de l'AD, on va le déplacer dans l'OU **ordinateurs** créé plus tôt.  
 
 ![image](https://user-images.githubusercontent.com/74317937/207448315-70945b70-edff-4c3e-964d-b928d27fb8b5.png)
-- Dans **Computers**, cliquer droit sur l'**ordinateur**
+
+- Dans **Computers**, cliquer droit sur l'**ordinateur**  
 
 ![image](https://user-images.githubusercontent.com/74317937/207451413-b34df4de-382f-4169-b348-8de6435ab292.png)
 ![image](https://user-images.githubusercontent.com/74317937/207451524-9b9a41d2-0477-435a-b83c-bb6e6e130127.png)
-   - l'ordinateur a bien été déplacé dans l'OU **ordinateurs**
+
+- l'ordinateur a bien été déplacé dans l'OU **ordinateurs**
 
 ![image](https://user-images.githubusercontent.com/74317937/207451755-4fb88f16-1555-4ed8-b534-739207657cf7.png)
 
