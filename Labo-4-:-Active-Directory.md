@@ -365,7 +365,7 @@ La GPMC (Group Policy Management Console) donne la possibilité de gérer de man
 Cliquez sur **Appliquer** et ensuite **OK**
 
 ![image](https://user-images.githubusercontent.com/74317937/209481207-cb378a86-75b9-40a5-8953-a6bb96de9dbd.png)  
-8. Faites de même avec les 2 autres paramètres
+8. Faites de même avec les 2 autres paramètres    
 9. Les 3 paramètres NTP sont ainsi activés
 
 ![image](https://user-images.githubusercontent.com/74317937/209481250-861adf39-e8f0-474d-a224-fe9b494e527b.png)
