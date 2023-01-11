@@ -260,7 +260,7 @@ Les traps SNMP sont les alertes qui nécessitent d'être reportées au NMS sans 
 Il y a 2 méthodes d'envoi des traps SNMP : 
 1. Les traps SNMP ont un OID unique, ce qui permet au NMS de les distinguer et les agents stockent leur signification dans des traps MIBs prévues à cet effet.
 2. Les données d'alerte sont déjà dans les traps SNMP qui ont alors le même OID et le NMS doit traiter les informations contenues à l'intérieur.  
-Les traps SNMP sont essentiels pour surveiller le réseau et émettre des alertes en fonction d'évènements prédéfinis tels que la perte de paquets excessives, une latence exagérée, une panne, une PBR (Policy-Based Routing) déficiente ...  
+Les traps SNMP sont essentiels pour surveiller le réseau et émettre des alertes en fonction d'évènements prédéfinis tels que la perte de paquets excessive, une latence exagérée, une panne, une PBR (Policy-Based Routing) déficiente ...  
 
 Contrairement aux requêtes SNMP qui elles sont envoyées sur le port 161, les traps SNMP sont envoyés sur le port 162.
 
